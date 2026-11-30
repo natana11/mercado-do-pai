@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T16:00:10-03:00",
+ "atualizado": "2026-11-30T07:02:43-03:00",
  "ofertas": [
   {
    "mercado": "fatima",
@@ -223,83 +223,73 @@
   },
   {
    "mercado": "fatima",
-   "produto": "Cerveja Flying Fish Long 330ml",
-   "tipo": "cerveja lata 330ml",
-   "preco": 2.9,
-   "unidade": "un",
-   "obs": "de R$ 5,79",
-   "valido_ate": "2026-11-29",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/oJ5YnUglOebr8lPXIFaY7M0wZsqu0etXAJjwZ7XG.png"
+   "produto": "Carne Bovina Resf Acém",
+   "tipo": "carne bovina kg",
+   "preco": 34.87,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 35,87",
+   "valido_ate": "2026-11-30",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/nQaqo11oAWwL6roUggOxzFEqC1QlAasBPnumKKpT.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Cerveja Stella Pure Gold Long 330ml",
-   "tipo": "cerveja lata 330ml",
-   "preco": 5.79,
+   "produto": "Sabão Líquido OMO Lavagem Perfeita Sachê 900ml",
+   "tipo": "sabao liquido sachet 900ml",
+   "preco": 12.88,
    "unidade": "un",
-   "obs": "de R$ 6,95",
-   "valido_ate": "2026-11-29",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/oJ5YnUglOebr8lPXIFaY7M0wZsqu0etXAJjwZ7XG.png"
+   "obs": "Sem Clube Fátima: R$ 13,88",
+   "valido_ate": "2026-11-30",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Cerveja Flying Fish lata 350ml",
-   "tipo": "cerveja lata 350ml",
-   "preco": 2.39,
+   "produto": "Água Sanitária Zavaski 1L",
+   "tipo": "agua sanitaria 1l",
+   "preco": 2.98,
    "unidade": "un",
-   "obs": "de R$ 4,78",
-   "valido_ate": "2026-11-29",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/oJ5YnUglOebr8lPXIFaY7M0wZsqu0etXAJjwZ7XG.png"
+   "obs": "Sem Clube Fátima: R$ 3,28",
+   "valido_ate": "2026-11-30",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Cerveja Brahma Chopp Lata 350ml",
-   "tipo": "cerveja lata 350ml",
-   "preco": 2.99,
+   "produto": "Desinfetante Guimarães 2L",
+   "tipo": "desinfetante 2l",
+   "preco": 7.98,
    "unidade": "un",
-   "obs": "de R$ 3,59",
-   "valido_ate": "2026-11-29",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/oJ5YnUglOebr8lPXIFaY7M0wZsqu0etXAJjwZ7XG.png"
+   "obs": "Sem Clube Fátima: R$ 8,98",
+   "valido_ate": "2026-11-30",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Bebida Beats Sabores Lata 269ml",
-   "tipo": "bebida lata 269ml",
-   "preco": 3.65,
+   "produto": "Vassoura Condor V-35 Varre Fácil",
+   "tipo": "vassoura un",
+   "preco": 12.88,
    "unidade": "un",
-   "obs": "de R$ 7,29",
-   "valido_ate": "2026-11-29",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/oJ5YnUglOebr8lPXIFaY7M0wZsqu0etXAJjwZ7XG.png"
+   "obs": "Sem Clube Fátima: R$ 13,88",
+   "valido_ate": "2026-11-30",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Bebida Beats Sabores Long 269ml",
-   "tipo": "bebida lata 269ml",
-   "preco": 4.19,
+   "produto": "Papel Higiênico Qualité Campione com 4",
+   "tipo": "papel higienico 4 un",
+   "preco": 4.98,
    "unidade": "un",
-   "obs": "de R$ 8,39",
-   "valido_ate": "2026-11-29",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/oJ5YnUglOebr8lPXIFaY7M0wZsqu0etXAJjwZ7XG.png"
+   "obs": "Sem Clube Fátima: R$ 5,98",
+   "valido_ate": "2026-11-30",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Cerveja Brahma Chopp zero Lata 350ml",
-   "tipo": "cerveja lata 350ml",
-   "preco": 2.99,
+   "produto": "Shampoo Palmolive 350ml (exceto kids e anticaspa)",
+   "tipo": "shampoo 350ml",
+   "preco": 7.98,
    "unidade": "un",
-   "obs": "de R$ 3,99",
-   "valido_ate": "2026-11-29",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/oJ5YnUglOebr8lPXIFaY7M0wZsqu0etXAJjwZ7XG.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Cerveja Original Lata 350ml",
-   "tipo": "cerveja lata 350ml",
-   "preco": 3.07,
-   "unidade": "un",
-   "obs": "de R$ 3,69",
-   "valido_ate": "2026-11-29",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/oJ5YnUglOebr8lPXIFaY7M0wZsqu0etXAJjwZ7XG.png"
+   "obs": "Sem Clube Fátima: R$ 8,98",
+   "valido_ate": "2026-11-30",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
   },
   {
    "mercado": "fatima",
@@ -1703,83 +1693,93 @@
   },
   {
    "mercado": "combo",
-   "produto": "Orquídea Phalaenopsis Pote 12",
-   "tipo": "orquidea pote 12",
-   "preco": 44.9,
+   "produto": "Castanha do Pará s/Casca Euro Company 100g",
+   "tipo": "castanha do pará sem casca 100g",
+   "preco": 18.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-11-29",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-27-11-jpeg-6b089389f0e7c.jpeg"
+   "valido_ate": "2026-12-13",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Orquídea Phalaenopsis Pote 6",
-   "tipo": "orquidea pote 6",
-   "preco": 19.9,
+   "produto": "Mix de Frutas Secas Euro Company 150g",
+   "tipo": "mix de frutas secas 150g",
+   "preco": 15.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-11-29",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-27-11-jpeg-6b089389f0e7c.jpeg"
+   "valido_ate": "2026-12-13",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Poinstia Pote 14",
-   "tipo": "planta vaso 14cm",
-   "preco": 24.9,
+   "produto": "Milho Torrado e Salgado Euro Company 100g",
+   "tipo": "milho torrado 100g",
+   "preco": 8.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-11-29",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-27-11-jpeg-6b089389f0e7c.jpeg"
+   "valido_ate": "2026-12-13",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Sementes Feltrin",
-   "tipo": "sementes",
-   "preco": 7.48,
-   "unidade": "cada",
+   "produto": "Castanha Caju Torrada s/Sal Euro Company 100g",
+   "tipo": "castanha de caju torrada 100g",
+   "preco": 17.98,
+   "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-11-29",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-27-11-jpeg-6b089389f0e7c.jpeg"
+   "valido_ate": "2026-12-13",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Zamioculcas Pote 17",
-   "tipo": "planta de interior",
-   "preco": 41.9,
+   "produto": "Castanha de Caju Feliz 100g",
+   "tipo": "castanha de caju 100g",
+   "preco": 15.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-11-29",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-27-11-jpeg-6b089389f0e7c.jpeg"
+   "valido_ate": "2026-12-13",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Peperômia Scandens Cuia 21",
-   "tipo": "planta pendente cuia 21",
-   "preco": 27.9,
+   "produto": "Ameixa Seca Feliz s/Caroço 100g",
+   "tipo": "ameixa seca sem caroço 100g",
+   "preco": 6.89,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-11-29",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-27-11-jpeg-6b089389f0e7c.jpeg"
+   "valido_ate": "2026-12-13",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Jiboia Verde Pendente Cuia 21",
-   "tipo": "planta pendente cuia 21",
-   "preco": 25.9,
+   "produto": "Uva Passa Escura Feliz s/Semente 100g",
+   "tipo": "uva passa escura sem semente 100g",
+   "preco": 3.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-11-29",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-27-11-jpeg-6b089389f0e7c.jpeg"
+   "valido_ate": "2026-12-13",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Samambaia Americana Cuia 21",
-   "tipo": "planta pendente cuia 21",
-   "preco": 31.9,
+   "produto": "Passa de Uva Preta s/Sementes Uniagro 500g",
+   "tipo": "uva passa preta sem semente 500g",
+   "preco": 15.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-11-29",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-27-11-jpeg-6b089389f0e7c.jpeg"
+   "valido_ate": "2026-12-13",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Ameixa Seca Preta s/Caroço Uniagro 500g",
+   "tipo": "ameixa seca preta sem caroço 500g",
+   "preco": 29.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-13",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
   }
  ]
 }
