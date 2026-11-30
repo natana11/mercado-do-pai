@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T11:00:15-03:00",
+ "atualizado": "2026-11-30T16:00:10-03:00",
  "ofertas": [
   {
    "mercado": "fatima",
@@ -290,106 +290,6 @@
    "obs": "Sem Clube Fátima: R$ 8,98",
    "valido_ate": "2026-11-30",
    "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Cerveja Skol Lata 350ml",
-   "tipo": "cerveja lata 350ml",
-   "preco": 3.49,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/XVqdOK8PON1PLdz2VtAB5VRQMTHWLIF9kKWopKyr.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Cerveja Antarctica Lata 350ml",
-   "tipo": "cerveja lata 350ml",
-   "preco": 3.49,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/XVqdOK8PON1PLdz2VtAB5VRQMTHWLIF9kKWopKyr.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Cerveja Flying Fish Lata 350ml",
-   "tipo": "cerveja lata 350ml",
-   "preco": 4.59,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/XVqdOK8PON1PLdz2VtAB5VRQMTHWLIF9kKWopKyr.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Cerveja Brahma Zero Lata 350ml",
-   "tipo": "cerveja lata 350ml",
-   "preco": 3.49,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/XVqdOK8PON1PLdz2VtAB5VRQMTHWLIF9kKWopKyr.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Cerveja Skol Zero Lata 350ml",
-   "tipo": "cerveja lata 350ml",
-   "preco": 3.49,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/XVqdOK8PON1PLdz2VtAB5VRQMTHWLIF9kKWopKyr.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Cerveja Corona Extra Long 330ml",
-   "tipo": "cerveja garrafa 330ml",
-   "preco": 7.39,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/XVqdOK8PON1PLdz2VtAB5VRQMTHWLIF9kKWopKyr.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Bebida Beats Long 269ml",
-   "tipo": "bebida lata 269ml",
-   "preco": 5.59,
-   "unidade": "un",
-   "obs": "Leve 3 Pague 2 nesta oferta a unidade sai por R$ 8,39",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/XVqdOK8PON1PLdz2VtAB5VRQMTHWLIF9kKWopKyr.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Bebida Beats Lata 269ml",
-   "tipo": "bebida lata 269ml",
-   "preco": 4.86,
-   "unidade": "un",
-   "obs": "Leve 3 Pague 2 nesta oferta a unidade sai por R$ 7,29",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/XVqdOK8PON1PLdz2VtAB5VRQMTHWLIF9kKWopKyr.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Refrigerante Pepsi Cola pet 2L",
-   "tipo": "refrigerante 2l",
-   "preco": 8.29,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/XVqdOK8PON1PLdz2VtAB5VRQMTHWLIF9kKWopKyr.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Refrigerante Sukita pet 2L",
-   "tipo": "refrigerante 2l",
-   "preco": 6.99,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/XVqdOK8PON1PLdz2VtAB5VRQMTHWLIF9kKWopKyr.png"
   },
   {
    "mercado": "combo",
