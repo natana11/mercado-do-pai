@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T16:00:10-03:00",
+ "atualizado": "2026-12-01T07:01:05-03:00",
  "ofertas": [
   {
    "mercado": "fatima",
@@ -223,73 +223,93 @@
   },
   {
    "mercado": "fatima",
-   "produto": "Carne Bovina Resf Acém",
-   "tipo": "carne bovina kg",
-   "preco": 34.87,
+   "produto": "Laranja Pera",
+   "tipo": "laranja kg",
+   "preco": 2.79,
    "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 35,87",
-   "valido_ate": "2026-11-30",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/nQaqo11oAWwL6roUggOxzFEqC1QlAasBPnumKKpT.png"
+   "obs": "Sem Clube Fátima: R$ 3,29 kg",
+   "valido_ate": "2026-12-02",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Sabão Líquido OMO Lavagem Perfeita Sachê 900ml",
-   "tipo": "sabao liquido sachet 900ml",
-   "preco": 12.88,
+   "produto": "Maçã Fuji Nacional 90/100 kg",
+   "tipo": "maca kg",
+   "preco": 4.78,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 4,98 kg",
+   "valido_ate": "2026-12-02",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Morango Bruggemann bandeja 250g",
+   "tipo": "morango un",
+   "preco": 3.98,
    "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 13,88",
-   "valido_ate": "2026-11-30",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
+   "obs": "Sem Clube Fátima: R$ 4,98 un",
+   "valido_ate": "2026-12-02",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Água Sanitária Zavaski 1L",
-   "tipo": "agua sanitaria 1l",
+   "produto": "Chuchu",
+   "tipo": "chuchu kg",
+   "preco": 1.99,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 2,49 kg",
+   "valido_ate": "2026-12-02",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Repolho Verde",
+   "tipo": "repolho un",
+   "preco": 2.99,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 3,49 un",
+   "valido_ate": "2026-12-02",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Abobrinha Italiana Fritura kg",
+   "tipo": "abobrinha kg",
    "preco": 2.98,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 3,28",
-   "valido_ate": "2026-11-30",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 3,48 kg",
+   "valido_ate": "2026-12-02",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Desinfetante Guimarães 2L",
-   "tipo": "desinfetante 2l",
-   "preco": 7.98,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 8,98",
-   "valido_ate": "2026-11-30",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
+   "produto": "Abobrinha Paulista",
+   "tipo": "abobrinha kg",
+   "preco": 2.28,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 2,78 kg",
+   "valido_ate": "2026-12-02",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Vassoura Condor V-35 Varre Fácil",
-   "tipo": "vassoura un",
-   "preco": 12.88,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 13,88",
-   "valido_ate": "2026-11-30",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
+   "produto": "Cenoura/Beterraba/Pepino salada kg",
+   "tipo": "legumes mistos kg",
+   "preco": 3.98,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 4,48 kg",
+   "valido_ate": "2026-12-02",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Papel Higiênico Qualité Campione com 4",
-   "tipo": "papel higienico 4 un",
-   "preco": 4.98,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 5,98",
-   "valido_ate": "2026-11-30",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Shampoo Palmolive 350ml (exceto kids e anticaspa)",
-   "tipo": "shampoo 350ml",
-   "preco": 7.98,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 8,98",
-   "valido_ate": "2026-11-30",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/GaICZq0T6E6VI9dTwZbUAPnGIKfyTC2Q36geddYC.png"
+   "produto": "Ovos Vermelhos Caipira Benedetta bandeja com 30",
+   "tipo": "ovos 30",
+   "preco": 12.98,
+   "unidade": "bdj",
+   "obs": "Sem Clube Fátima: R$ 13,98 bdj",
+   "valido_ate": "2026-12-01",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/7C2CVdH1nkA7KDYmkKqCeKBAgEyoKW0hP6Etzc93.png"
   },
   {
    "mercado": "combo",
