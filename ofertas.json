@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T16:00:10-03:00",
+ "atualizado": "2026-12-03T07:01:13-03:00",
  "ofertas": [
   {
    "mercado": "fatima",
@@ -220,266 +220,6 @@
    "obs": "Sem Clube Fátima: R$ 23,98 un",
    "valido_ate": "2026-12-06",
    "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/cKF1wxWbdeZuad2zO4imV0jF1KAvxGGsqgqENdbd.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Laranja Pera",
-   "tipo": "laranja kg",
-   "preco": 2.79,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 3,29 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Maçã Fuji Nacional 90/100 kg",
-   "tipo": "maca kg",
-   "preco": 4.78,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 4,98 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Morango Bruggemann bandeja 250g",
-   "tipo": "morango un",
-   "preco": 3.98,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 4,98 un",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Chuchu",
-   "tipo": "chuchu kg",
-   "preco": 1.99,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 2,49 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Repolho Verde",
-   "tipo": "repolho un",
-   "preco": 2.99,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 3,49 un",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Abobrinha Italiana Fritura kg",
-   "tipo": "abobrinha kg",
-   "preco": 2.98,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 3,48 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Abobrinha Paulista",
-   "tipo": "abobrinha kg",
-   "preco": 2.28,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 2,78 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Cenoura/Beterraba/Pepino salada kg",
-   "tipo": "legumes mistos kg",
-   "preco": 3.98,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 4,48 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/IYDCjqoNg7purFwpLcU3BA0tlm3zpLY3wdMAf1Md.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Therezopolis Lata 350ml",
-   "tipo": "cerveja lata 350ml",
-   "preco": 2.69,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 3,19 un",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/zKh8i6vcvzrfT4CPibh0nog36SITu7CrHsKXZDGd.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Carne Bovina Refs Costela Mingá kg",
-   "tipo": "carne bovina costela kg",
-   "preco": 23.9,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 25,90 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/bol5WiOatVqsjZpCMd9MbW95rbSJtk1IeWNR6hh4.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Carne Bovina Refs Alcatra kg",
-   "tipo": "carne bovina alcatra kg",
-   "preco": 49.9,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 51,90 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/bol5WiOatVqsjZpCMd9MbW95rbSJtk1IeWNR6hh4.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Carne Bovina Refs Paleta kg",
-   "tipo": "carne paleta kg",
-   "preco": 37.9,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 39,90 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/bol5WiOatVqsjZpCMd9MbW95rbSJtk1IeWNR6hh4.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Carne Bovina Cong. Capa Contra Filé Boi Brasil vacuo kg",
-   "tipo": "carne bovina contrafilé congelada kg",
-   "preco": 32.9,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 34,90 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/bol5WiOatVqsjZpCMd9MbW95rbSJtk1IeWNR6hh4.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Costela Suína kg",
-   "tipo": "costela suína kg",
-   "preco": 17.98,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 19,98 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/bol5WiOatVqsjZpCMd9MbW95rbSJtk1IeWNR6hh4.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "File Coxa Sobrecoxa Morgana IQF 1kg",
-   "tipo": "frango file coxa sobrecoxa congelada 1kg",
-   "preco": 11.98,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 12,98 un",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/bol5WiOatVqsjZpCMd9MbW95rbSJtk1IeWNR6hh4.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Sobrecoxa Macedo IQF 1kg",
-   "tipo": "frango sobrecoxa congelada 1kg",
-   "preco": 10.98,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 11,98 un",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/bol5WiOatVqsjZpCMd9MbW95rbSJtk1IeWNR6hh4.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Coxa Morgana IQF 1kg",
-   "tipo": "frango coxa congelada 1kg",
-   "preco": 7.98,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 8,98 un",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/bol5WiOatVqsjZpCMd9MbW95rbSJtk1IeWNR6hh4.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Carne Bovina Resf Coxão Mole",
-   "tipo": "carne bovina kg",
-   "preco": 41.9,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 43,90",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/AbK9LdEReQ4e6uAf1HvzUmDIyci6qVYpzbptrh63.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Pão Doce Fátima kg",
-   "tipo": "pao doce kg",
-   "preco": 13.9,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 14,90 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/Ccvkj3yL7McKB9kFYUIVOTuuHvGexxzWXCLbOt49.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Pão Francês Fátima kg",
-   "tipo": "pao frances kg",
-   "preco": 12.9,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 13,90 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/Ccvkj3yL7McKB9kFYUIVOTuuHvGexxzWXCLbOt49.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Bolo Mesclado/Limão Formigueiro Fátima kg",
-   "tipo": "bolo mesclado limao formigueiro kg",
-   "preco": 19.9,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 20,90 kg",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/Ccvkj3yL7McKB9kFYUIVOTuuHvGexxzWXCLbOt49.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Pastel de Forno unidade",
-   "tipo": "pastel de forno un",
-   "preco": 4.99,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 5,49 un",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/Ccvkj3yL7McKB9kFYUIVOTuuHvGexxzWXCLbOt49.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Pastel dallex unidade",
-   "tipo": "pastel dallex un",
-   "preco": 3.99,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 4,49 un",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/Ccvkj3yL7McKB9kFYUIVOTuuHvGexxzWXCLbOt49.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Presunto Fatiado Latesa 120g",
-   "tipo": "presunto fatiado latesa 120g",
-   "preco": 5.29,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 5,99 un",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/Ccvkj3yL7McKB9kFYUIVOTuuHvGexxzWXCLbOt49.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Bebida Lactea UHT Tirol 1L",
-   "tipo": "bebida lactea uht tirol 1l",
-   "preco": 7.39,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 7,99 un",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/Ccvkj3yL7McKB9kFYUIVOTuuHvGexxzWXCLbOt49.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Queijo Fatiado Tirol 150g",
-   "tipo": "queijo fatiado tirol 150g",
-   "preco": 6.99,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 7,99 un",
-   "valido_ate": "2026-12-02",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/Ccvkj3yL7McKB9kFYUIVOTuuHvGexxzWXCLbOt49.png"
   },
   {
    "mercado": "combo",
@@ -1870,6 +1610,106 @@
    "obs": null,
    "valido_ate": "2026-12-13",
    "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Barbie Fashion Ref:T7439",
+   "tipo": "boneca fashion",
+   "preco": 39.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/especial-brinquedos-combo-03-12-2026-jpeg-6b107b2906ede.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Boneca Super Toys Nenequinha",
+   "tipo": "boneca bebe",
+   "preco": 26.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/especial-brinquedos-combo-03-12-2026-jpeg-6b107b2906ede.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Kit Miçangas Biju Princesas c/120 Peças",
+   "tipo": "kit miçangas princesa",
+   "preco": 22.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/especial-brinquedos-combo-03-12-2026-jpeg-6b107b2906ede.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Barbie Praia Sortida",
+   "tipo": "boneca",
+   "preco": 34.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/especial-brinquedos-combo-03-12-2026-jpeg-6b107b2906ede.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Brinquedo Braço Biónico dos Vingadores Avengers",
+   "tipo": "brinquedo",
+   "preco": 29.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/especial-brinquedos-combo-03-12-2026-jpeg-6b107b2906ede.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Jogo Uno Original Mattel",
+   "tipo": "jogo de cartas",
+   "preco": 21.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/especial-brinquedos-combo-03-12-2026-jpeg-6b107b2906ede.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Carrinho Básico Matchbox",
+   "tipo": "brinquedo carrinho",
+   "preco": 18.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/especial-brinquedos-combo-03-12-2026-jpeg-6b107b2906ede.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Carrinho Hot Wheels Básico Ref.:C4982",
+   "tipo": "brinquedo carrinho",
+   "preco": 19.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/especial-brinquedos-combo-03-12-2026-jpeg-6b107b2906ede.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Carro Hot Wheels Monster Truck",
+   "tipo": "brinquedo carrinho",
+   "preco": 59.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/especial-brinquedos-combo-03-12-2026-jpeg-6b107b2906ede.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Brinquedo Dinossauro Etitoys",
+   "tipo": "brinquedo dinossauro",
+   "preco": 9.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/especial-brinquedos-combo-03-12-2026-jpeg-6b107b2906ede.jpeg"
   }
  ]
 }
