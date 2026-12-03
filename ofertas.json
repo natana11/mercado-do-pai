@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T07:01:13-03:00",
+ "atualizado": "2026-12-03T11:01:08-03:00",
  "ofertas": [
   {
    "mercado": "fatima",
@@ -220,6 +220,96 @@
    "obs": "Sem Clube Fátima: R$ 23,98 un",
    "valido_ate": "2026-12-06",
    "fonte": "https://fatimasupermercados.com.br/storage/media/2026/11/cKF1wxWbdeZuad2zO4imV0jF1KAvxGGsqgqENdbd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Carne Bovina Resf Coxão Mole",
+   "tipo": "carne bovina kg",
+   "preco": 41.9,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 43,90",
+   "valido_ate": "2026-12-03",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/eRQKT6fDqV9JgXG43dU6MbqHvUZAORK9t1Y9VqxR.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Pão Doce Fátima kg",
+   "tipo": "pao doce kg",
+   "preco": 13.9,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 14,90 kg",
+   "valido_ate": "2026-12-03",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Pão Francês Fátima kg",
+   "tipo": "pao frances kg",
+   "preco": 12.9,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 13,90 kg",
+   "valido_ate": "2026-12-03",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Bolo Mesclado/Limão Formigueiro Fátima kg",
+   "tipo": "bolo mesclado limao formigueiro kg",
+   "preco": 19.9,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 20,90 kg",
+   "valido_ate": "2026-12-03",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Pastel de Forno unidade",
+   "tipo": "pastel de forno un",
+   "preco": 4.99,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 5,49 un",
+   "valido_ate": "2026-12-03",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Pastel dallex unidade",
+   "tipo": "pastel dallex un",
+   "preco": 3.99,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 4,49 un",
+   "valido_ate": "2026-12-03",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Presunto Fatiado Latesa 120g",
+   "tipo": "presunto fatiado latesa 120g",
+   "preco": 5.29,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 5,99 un",
+   "valido_ate": "2026-12-03",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Bebida Lactea UHT Tirol 1L",
+   "tipo": "bebida lactea uht tirol 1l",
+   "preco": 7.39,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 7,99 un",
+   "valido_ate": "2026-12-03",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Queijo Fatiado Tirol 150g",
+   "tipo": "queijo fatiado tirol 150g",
+   "preco": 6.99,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 7,99 un",
+   "valido_ate": "2026-12-03",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
   },
   {
    "mercado": "combo",
