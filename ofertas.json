@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T16:00:08-03:00",
+ "atualizado": "2026-12-04T07:03:52-03:00",
  "ofertas": [
   {
    "mercado": "fatima",
@@ -223,93 +223,303 @@
   },
   {
    "mercado": "fatima",
-   "produto": "Carne Bovina Resf Coxão Mole",
-   "tipo": "carne bovina kg",
-   "preco": 41.9,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 43,90",
-   "valido_ate": "2026-12-03",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/eRQKT6fDqV9JgXG43dU6MbqHvUZAORK9t1Y9VqxR.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Pão Doce Fátima kg",
-   "tipo": "pao doce kg",
-   "preco": 13.9,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 14,90 kg",
-   "valido_ate": "2026-12-03",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Pão Francês Fátima kg",
-   "tipo": "pao frances kg",
-   "preco": 12.9,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 13,90 kg",
-   "valido_ate": "2026-12-03",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Bolo Mesclado/Limão Formigueiro Fátima kg",
-   "tipo": "bolo mesclado limao formigueiro kg",
-   "preco": 19.9,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 20,90 kg",
-   "valido_ate": "2026-12-03",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Pastel de Forno unidade",
-   "tipo": "pastel de forno un",
-   "preco": 4.99,
+   "produto": "Cerveja Budweiser Lata 350ml",
+   "tipo": "cerveja lata 350ml",
+   "preco": 3.29,
    "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 5,49 un",
-   "valido_ate": "2026-12-03",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
+   "obs": "Máximo 8 combos por CPF; Sem Clube Fátima: R$ 3,95 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/V4bQysdzw2fZtvJYlRVDnlWyHEGuu2IfeNjCYSnN.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Pastel dallex unidade",
-   "tipo": "pastel dallex un",
+   "produto": "Água Mineral Armazém 510ml",
+   "tipo": "agua mineral 510ml",
+   "preco": 1.19,
+   "unidade": "un",
+   "obs": "Máximo 6 unidades por CPF no clube; Sem Clube Fátima: R$ 1,2",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/V4bQysdzw2fZtvJYlRVDnlWyHEGuu2IfeNjCYSnN.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Energético Baly Lata 473ml",
+   "tipo": "energetico lata 473ml",
+   "preco": 4.49,
+   "unidade": "un",
+   "obs": "Leve 4 Pague 3; Sem Clube Fátima: R$ 5,99",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/V4bQysdzw2fZtvJYlRVDnlWyHEGuu2IfeNjCYSnN.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Banana Caturra kg",
+   "tipo": "banana kg",
+   "preco": 1.99,
+   "unidade": "kg",
+   "obs": "Máximo 10kg por CPF no clube; Sem Clube Fátima: R$ 2,99 kg",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/V4bQysdzw2fZtvJYlRVDnlWyHEGuu2IfeNjCYSnN.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Panettone/Chocotonne Forneria Itália 300g",
+   "tipo": "panettone 300g",
+   "preco": 7.98,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 8,98 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/V4bQysdzw2fZtvJYlRVDnlWyHEGuu2IfeNjCYSnN.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Leite uht Dália 1L",
+   "tipo": "leite 1l",
+   "preco": 3.78,
+   "unidade": "un",
+   "obs": "Máximo 24 unidades por CPF no clube; Sem Clube Fátima: R$ 4,",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/V4bQysdzw2fZtvJYlRVDnlWyHEGuu2IfeNjCYSnN.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Leite Condensado TP Tirol 395g",
+   "tipo": "leite condensado 395g",
+   "preco": 5.19,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 5,69 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/YNtQkC7jANLOnEQkBdyqZCsFudclKJ620lBvpnZ7.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Biscoito Leite Isabela 350g",
+   "tipo": "biscoito 350g",
+   "preco": 3.98,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 4,98 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/YNtQkC7jANLOnEQkBdyqZCsFudclKJ620lBvpnZ7.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Bebida Lactea Batavo bandeja 510g",
+   "tipo": "bebida lactea 510g",
    "preco": 3.99,
    "unidade": "un",
    "obs": "Sem Clube Fátima: R$ 4,49 un",
-   "valido_ate": "2026-12-03",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/YNtQkC7jANLOnEQkBdyqZCsFudclKJ620lBvpnZ7.png"
   },
   {
    "mercado": "fatima",
-   "produto": "Presunto Fatiado Latesa 120g",
-   "tipo": "presunto fatiado latesa 120g",
-   "preco": 5.29,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 5,99 un",
-   "valido_ate": "2026-12-03",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Bebida Lactea UHT Tirol 1L",
-   "tipo": "bebida lactea uht tirol 1l",
-   "preco": 7.39,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 7,99 un",
-   "valido_ate": "2026-12-03",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Queijo Fatiado Tirol 150g",
-   "tipo": "queijo fatiado tirol 150g",
+   "produto": "Oleo Soja Coamo pet 90ml",
+   "tipo": "oleo vegetal 90ml",
    "preco": 6.99,
    "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 7,99 un",
-   "valido_ate": "2026-12-03",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/XTEjySElqBrCB6T1Moxkj1zD8TTIOhevIFJ8WRoE.png"
+   "obs": "Sem Clube Fátima: R$ 7,49 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/YNtQkC7jANLOnEQkBdyqZCsFudclKJ620lBvpnZ7.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Carne Bovina Resf Tatu",
+   "tipo": "carne bovina kg",
+   "preco": 37.9,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 39,90",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/Q0KpV1YvG4IQXbGm92y0mhjZnjkQVR5pw2eVSvfv.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Leite pó Molico Desnatado 280g grátis 10%",
+   "tipo": "leite em pó 280g",
+   "preco": 17.99,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 18,99",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/Q0KpV1YvG4IQXbGm92y0mhjZnjkQVR5pw2eVSvfv.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Café Caboclo Tradicional 500g",
+   "tipo": "cafe 500g",
+   "preco": 17.98,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 18,98",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/Q0KpV1YvG4IQXbGm92y0mhjZnjkQVR5pw2eVSvfv.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Macarrão Ovos Parati parafuso/espaguete 400g",
+   "tipo": "macarrao 400g",
+   "preco": 2.97,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 3,47",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/Q0KpV1YvG4IQXbGm92y0mhjZnjkQVR5pw2eVSvfv.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Batata inglesa lav. empacotada /beterraba kg",
+   "tipo": "batata kg",
+   "preco": 2.99,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 3,99",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/Q0KpV1YvG4IQXbGm92y0mhjZnjkQVR5pw2eVSvfv.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Sorvete Nestlé tradicional 1,5L",
+   "tipo": "sorvete 1.5l",
+   "preco": 19.9,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 21,90",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/Q0KpV1YvG4IQXbGm92y0mhjZnjkQVR5pw2eVSvfv.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Whisky White Horse 1L",
+   "tipo": "whisky 1l",
+   "preco": 57.9,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 58,90",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/Q0KpV1YvG4IQXbGm92y0mhjZnjkQVR5pw2eVSvfv.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Lava Louças ypê 500ml",
+   "tipo": "lava louças 500ml",
+   "preco": 1.99,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 2,49 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/W4HJNa7sVDiEX8pd7bMFCeNaC3sKFCx7p2NjkaMk.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Desodorante Aero Bozzano 150ml/ Monange 150ml",
+   "tipo": "desodorante 150ml",
+   "preco": 7.99,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 8,99 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/W4HJNa7sVDiEX8pd7bMFCeNaC3sKFCx7p2NjkaMk.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Sabonete Dove regular 90g",
+   "tipo": "sabonete 90g",
+   "preco": 3.99,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 4,99 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/W4HJNa7sVDiEX8pd7bMFCeNaC3sKFCx7p2NjkaMk.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Amaciante Concentrado Girando Sol 1L",
+   "tipo": "amaciante 1l",
+   "preco": 12.98,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 13,98 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/W4HJNa7sVDiEX8pd7bMFCeNaC3sKFCx7p2NjkaMk.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Papel Higiênico FS Sirius Neutro 60m com 12",
+   "tipo": "papel higiênico 12un",
+   "preco": 12.99,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 13,99 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/W4HJNa7sVDiEX8pd7bMFCeNaC3sKFCx7p2NjkaMk.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Sabão pó sachê Brilhante Limpeza Total 2,4kg",
+   "tipo": "sabão em pó 2.4kg",
+   "preco": 17.98,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 18,98 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/W4HJNa7sVDiEX8pd7bMFCeNaC3sKFCx7p2NjkaMk.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Carne Bovina Resf Contra Filé Hagool vacuo/ Maminha vacuo kg",
+   "tipo": "carne contrafilé kg",
+   "preco": 48.87,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 52,87 kg",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/hEBAwHuym3iiItiLk3lAimSwBzxjTey5ziJPp0fd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Ovos vermelhos Jane/Benedeta bandeja com 30",
+   "tipo": "ovos 30",
+   "preco": 10.98,
+   "unidade": "bdj",
+   "obs": "Sem Clube Fátima: R$ 12,98 bdj",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/hEBAwHuym3iiItiLk3lAimSwBzxjTey5ziJPp0fd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Coxa Sobrecoxa Macedo pacote kg",
+   "tipo": "carne de frango kg",
+   "preco": 7.87,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 8,87 kg",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/hEBAwHuym3iiItiLk3lAimSwBzxjTey5ziJPp0fd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Queijo Fatiado mussarela D'nona 300g/Queijo prato Lactovale 300g",
+   "tipo": "queijo fatiado 300g",
+   "preco": 9.87,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 10,87 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/hEBAwHuym3iiItiLk3lAimSwBzxjTey5ziJPp0fd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Paleta Suína com osso e couro kg",
+   "tipo": "carne paleta suína kg",
+   "preco": 6.98,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 7,98 kg",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/hEBAwHuym3iiItiLk3lAimSwBzxjTey5ziJPp0fd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "File de peito de frango pacote kg",
+   "tipo": "carne de frango filé peito kg",
+   "preco": 13.87,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 14,87 kg",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/hEBAwHuym3iiItiLk3lAimSwBzxjTey5ziJPp0fd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Suco 50% integral Mac Friot Laranja 1,5L",
+   "tipo": "suco laranja 1.5l",
+   "preco": 8.87,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 9,87 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/hEBAwHuym3iiItiLk3lAimSwBzxjTey5ziJPp0fd.png"
   },
   {
    "mercado": "combo",
@@ -1700,6 +1910,86 @@
    "obs": null,
    "valido_ate": "2026-12-13",
    "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Orquídea Phalaenopsis Pote 12",
+   "tipo": "orquidea pote 12",
+   "preco": 45.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-06",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-04-12-2026-jpeg-6b11d01351a78.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Orquídea Phalaenopsis Pote 6",
+   "tipo": "orquidea pote 6",
+   "preco": 20.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-06",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-04-12-2026-jpeg-6b11d01351a78.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Poinsetia Pote 6",
+   "tipo": "poinsetia pote 6",
+   "preco": 6.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-06",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-04-12-2026-jpeg-6b11d01351a78.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Poinsetia Pote 14",
+   "tipo": "poinsetia pote 14",
+   "preco": 26.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-06",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-04-12-2026-jpeg-6b11d01351a78.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Anthurium Pote 6",
+   "tipo": "planta vaso",
+   "preco": 14.48,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-06",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-04-12-2026-jpeg-6b11d01351a78.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Kalanchoe Dobrado Pote 15",
+   "tipo": "planta em vaso 15cm",
+   "preco": 18.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-06",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-04-12-2026-jpeg-6b11d01351a78.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Samambaia Americana Cuia 21",
+   "tipo": "planta em cuia 21cm",
+   "preco": 30.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-06",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-04-12-2026-jpeg-6b11d01351a78.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Dinheiro em Penca Cuia 21",
+   "tipo": "planta pendente em cuia 21cm",
+   "preco": 21.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-06",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/primavera-combo-04-12-2026-jpeg-6b11d01351a78.jpeg"
   },
   {
    "mercado": "combo",
