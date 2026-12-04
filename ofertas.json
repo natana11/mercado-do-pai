@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T11:01:07-03:00",
+ "atualizado": "2026-12-04T16:04:42-03:00",
  "ofertas": [
   {
    "mercado": "fatima",
@@ -570,6 +570,96 @@
    "obs": null,
    "valido_ate": "2026-12-13",
    "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/BaFdUlga5fFzWzOFnGEBQq1zFQgbClGWOaiLqFwm.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Refrigerante Guaraná Antarctica 2L",
+   "tipo": "refrigerante 2l",
+   "preco": 9.39,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-16",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/CvcrcTY9EOq2ZTqxW66JhD0ozgnYASLvsS50pkCE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Cerveja Skol zero Lata 350ml",
+   "tipo": "cerveja lata 350ml",
+   "preco": 3.49,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-16",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/CvcrcTY9EOq2ZTqxW66JhD0ozgnYASLvsS50pkCE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Refrigerante H2OH 500ml",
+   "tipo": "refrigerante 500ml",
+   "preco": 4.39,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-16",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/CvcrcTY9EOq2ZTqxW66JhD0ozgnYASLvsS50pkCE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Cerveja Antarctica Lata 350ml pack com 18",
+   "tipo": "cerveja lata 350ml",
+   "preco": 3.49,
+   "unidade": "un",
+   "obs": "o pack com 18 = R$62,82",
+   "valido_ate": "2026-12-16",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/CvcrcTY9EOq2ZTqxW66JhD0ozgnYASLvsS50pkCE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Cerveja Brahma Zero Lata 350ml",
+   "tipo": "cerveja lata 350ml",
+   "preco": 3.59,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-16",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/CvcrcTY9EOq2ZTqxW66JhD0ozgnYASLvsS50pkCE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Cerveja Antarctica Lata 350ml",
+   "tipo": "cerveja lata 350ml",
+   "preco": 3.59,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-16",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/CvcrcTY9EOq2ZTqxW66JhD0ozgnYASLvsS50pkCE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Cerveja Skol Lata 350ml",
+   "tipo": "cerveja lata 350ml",
+   "preco": 3.59,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-16",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/CvcrcTY9EOq2ZTqxW66JhD0ozgnYASLvsS50pkCE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Cerveja Stella Artois Pure Gold Long neck 330ml",
+   "tipo": "cerveja garrafa 330ml",
+   "preco": 7.39,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-16",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/CvcrcTY9EOq2ZTqxW66JhD0ozgnYASLvsS50pkCE.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Cerveja Stella Artois Long Neck 330ml",
+   "tipo": "cerveja garrafa 330ml",
+   "preco": 6.59,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-16",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/CvcrcTY9EOq2ZTqxW66JhD0ozgnYASLvsS50pkCE.png"
   },
   {
    "mercado": "combo",
