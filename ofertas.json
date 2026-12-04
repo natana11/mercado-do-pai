@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T07:03:52-03:00",
+ "atualizado": "2026-12-04T11:01:07-03:00",
  "ofertas": [
   {
    "mercado": "fatima",
@@ -520,6 +520,56 @@
    "obs": "Sem Clube Fátima: R$ 9,87 un",
    "valido_ate": "2026-12-05",
    "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/hEBAwHuym3iiItiLk3lAimSwBzxjTey5ziJPp0fd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Cerveja Budweiser ZERO Lata 350ml",
+   "tipo": "cerveja lata 350ml",
+   "preco": 3.37,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-13",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/BaFdUlga5fFzWzOFnGEBQq1zFQgbClGWOaiLqFwm.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Bebida Beats Sense/GT Green mix/Red mix/Tropical Long 269ml",
+   "tipo": "bebida lata 269ml",
+   "preco": 5.59,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-13",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/BaFdUlga5fFzWzOFnGEBQq1zFQgbClGWOaiLqFwm.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Cerveja Corona Extra Long 330ml",
+   "tipo": "cerveja garrafa 330ml",
+   "preco": 5.99,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-13",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/BaFdUlga5fFzWzOFnGEBQq1zFQgbClGWOaiLqFwm.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Bebida Beats Sense/Red mix/Green mix/Tropical Lata 269ml",
+   "tipo": "bebida lata 269ml",
+   "preco": 5.47,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-13",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/BaFdUlga5fFzWzOFnGEBQq1zFQgbClGWOaiLqFwm.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Cerveja retornavel profissa Skol 300ml",
+   "tipo": "cerveja garrafa 300ml",
+   "preco": 2.33,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-13",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/BaFdUlga5fFzWzOFnGEBQq1zFQgbClGWOaiLqFwm.png"
   },
   {
    "mercado": "combo",
