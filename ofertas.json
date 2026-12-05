@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T16:04:42-03:00",
+ "atualizado": "2026-12-05T07:15:15-03:00",
  "ofertas": [
   {
    "mercado": "fatima",
@@ -523,6 +523,16 @@
   },
   {
    "mercado": "fatima",
+   "produto": "Coxinha Frango 60g - Clube Fátima",
+   "tipo": "coxinha frango 60g",
+   "preco": 0.99,
+   "unidade": "un",
+   "obs": "sem Clube Fátima: R$1,99 un",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/NzLX1utJILicu6em8MYO06uo569Rgl3hDPMVPZLq.png"
+  },
+  {
+   "mercado": "fatima",
    "produto": "Cerveja Budweiser ZERO Lata 350ml",
    "tipo": "cerveja lata 350ml",
    "preco": 3.37,
@@ -663,553 +673,793 @@
   },
   {
    "mercado": "combo",
-   "produto": "Lasanha Perdigão à Bolonhesa 1kg",
-   "tipo": "lasanha 1kg",
-   "preco": 13.98,
+   "produto": "Coxa e Sobrecoxa de Frango c/Porção Dorsal Canção Congeladas",
+   "tipo": "frango congelado",
+   "preco": 6.98,
    "unidade": "kg",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-1-jpeg-6b08940f544aa.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Filezinho de Frango Sassami Canção Congelado 1kg",
-   "tipo": "filezinho de frango congelado 1kg",
-   "preco": 16.48,
+   "produto": "Maminha Bovina Masterboi Resfriada Pedaço kg",
+   "tipo": "carne bovina",
+   "preco": 51.9,
    "unidade": "kg",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-1-jpeg-6b08940f544aa.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Fraldinha Bovina Masterboi Resfriada Pedaço kg",
+   "tipo": "carne bovina",
+   "preco": 39.98,
+   "unidade": "kg",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Queijo Mussarela Santo Formaggio kg",
+   "tipo": "queijo mussarela kg",
+   "preco": 29.9,
+   "unidade": "kg",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Leite Parmalat 1l (Exceto Garrafa/Zero Lactose)",
+   "tipo": "leite 1l",
+   "preco": 3.89,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
   },
   {
    "mercado": "combo",
    "produto": "Cerveja Eisenbahn Pilsen ou Unfiltered 350ml",
    "tipo": "cerveja lata 350ml",
-   "preco": 3.78,
+   "preco": 3.68,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-1-jpeg-6b08940f544aa.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Farinha de Trigo Roseflor 5kg",
-   "tipo": "farinha de trigo 5kg",
-   "preco": 15.9,
+   "produto": "Cerveja Devassa 350ml",
+   "tipo": "cerveja lata 350ml",
+   "preco": 2.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-1-jpeg-6b08940f544aa.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Cerveja Sol Premium 330ml",
-   "tipo": "cerveja 330ml",
-   "preco": 4.98,
+   "produto": "Massa c/Ovos Roberta 500g",
+   "tipo": "massa 500g",
+   "preco": 1.88,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-1-jpeg-6b08940f544aa.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Lava-roupas em Pó Brilhante s/Perfume 4kg",
-   "tipo": "detergente em po 4kg",
-   "preco": 29.9,
+   "produto": "Arroz Pilão Parboilizado Tipo 1 5kg",
+   "tipo": "arroz 5kg",
+   "preco": 14.7,
    "unidade": "un",
-   "obs": "Levando mais sai R$ 26,90",
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-1-jpeg-6b08940f544aa.jpeg"
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Desodorante Gillette Clear 82g",
-   "tipo": "desodorante 82g",
-   "preco": 27.98,
+   "produto": "Açúcar Refinado Docesucar 1kg",
+   "tipo": "acucar 1kg",
+   "preco": 3.38,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-1-jpeg-6b08940f544aa.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Papel Higiênico Mili 60m c/12un",
-   "tipo": "papel higienico 60m 12un",
-   "preco": 23.98,
+   "produto": "Ovos Vermelhos c/30un",
+   "tipo": "ovos 30",
+   "preco": 12.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-1-jpeg-6b08940f544aa.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Camarão Aromas do Mar Pequeno Descascado Congelado 500g",
-   "tipo": "camarão descascado congelado 500g",
-   "preco": 33.98,
+   "produto": "Papel Higiênico Stylus 20m c/24un",
+   "tipo": "papel higienico 24un",
+   "preco": 19.98,
+   "unidade": "un",
+   "obs": "Levando mais sai R$ 18,68",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Fralda Huggies Supre Care Hiper M66/G58/XG56/XXG54/XXXG46",
+   "tipo": "fralda hiper",
+   "preco": 67.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-2-jpeg-6b0894114c8ee.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Lava-roupas em Pó Brilhante 2,4kg",
+   "tipo": "lava roupas 2.4kg",
+   "preco": 18.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-01-jpeg-6b13236e93c46.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Linguiça Tipo Calabresa Sadia ou Perdigão 2,5kg",
+   "tipo": "linguica calabresa 2.5kg",
+   "preco": 49.9,
+   "unidade": "cada",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Filé de Costela Bovina Friboi Maturatta",
+   "tipo": "carne costela bovina kg",
+   "preco": 49.9,
+   "unidade": "kg",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Pernil Suíno c/Osso Sabor Catarinense Resfriado",
+   "tipo": "carne pernil suino kg",
+   "preco": 16.98,
+   "unidade": "kg",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Filezinho de Frango Sassami Perdigão 1kg",
+   "tipo": "frango file 1kg",
+   "preco": 14.98,
+   "unidade": "kg",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Cerveja Itaipava 350ml",
+   "tipo": "cerveja lata 350ml",
+   "preco": 2.78,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Bebida Láctea Showkinho 200ml",
+   "tipo": "bebida lactea 200ml",
+   "preco": 0.89,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Iogurte Nestlé morango 1150g",
+   "tipo": "iogurte 1150g",
+   "preco": 11.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Auroggets Aurora crocante 900g",
+   "tipo": "auroggets 900g",
+   "preco": 13.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Cerveja Brahma Zero 350ml",
+   "tipo": "cerveja lata 350ml",
+   "preco": 3.48,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Cerveja Lohn Ultra s/Glúten 350ml",
+   "tipo": "cerveja lata 350ml",
+   "preco": 2.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Cerveja Lohn Bier Premium Lager 600ml",
+   "tipo": "cerveja garrafa 600ml",
+   "preco": 4.88,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Vodka Smirnoff 998ml",
+   "tipo": "vodka garrafa 998ml",
+   "preco": 33.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Milho Verde Fugini Sachê 170g",
+   "tipo": "milho verde sachê 170g",
+   "preco": 2.48,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Alho Triturado Di Maria 1,01kg",
+   "tipo": "alho triturado 1kg",
+   "preco": 10.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Ovos de Codorna GLC 300g",
+   "tipo": "ovos codorna 300g",
+   "preco": 9.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Batata Palha Mister Poteitos 270g",
+   "tipo": "batata palha 270g",
+   "preco": 12.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Creme de Leite Italac 200g",
+   "tipo": "creme de leite 200g",
+   "preco": 2.38,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Biscoito Isabela Leite/ Maria/ Maizena 350g",
+   "tipo": "biscoito 350g",
+   "preco": 4.78,
+   "unidade": "cada",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Batata Ondulada Yokitos 380g",
+   "tipo": "batata ondulada 380g",
+   "preco": 22.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-02-jpeg-6b13236882c67.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Posta de Tilápia Copacol Congelada 800g",
+   "tipo": "posta de tilapia congelada 800g",
+   "preco": 19.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
   },
   {
    "mercado": "combo",
    "produto": "Filé de Tilápia Borgert Congelado 800g",
-   "tipo": "filé de tilápia congelado 800g",
-   "preco": 39.98,
+   "tipo": "file de tilapia congelado 800g",
+   "preco": 37.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-2-jpeg-6b0894114c8ee.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Pernil Suíno c/Osso Sabor Catarina Resfriado Pedaço kg",
-   "tipo": "pernil suíno resfriado kg",
-   "preco": 16.98,
+   "produto": "Bisteca Suína Pamplona Fatiada Congelada kg",
+   "tipo": "bisteca suina fatiada congelada kg",
+   "preco": 14.98,
    "unidade": "kg",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-2-jpeg-6b0894114c8ee.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
   },
   {
    "mercado": "combo",
    "produto": "Linguiça Toscana Sabor Catarina Resfriada 650g",
-   "tipo": "linguiça toscana resfriada 650g",
+   "tipo": "linguica toscana resfriada 650g",
    "preco": 16.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-2-jpeg-6b0894114c8ee.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Coxa e Sobrecoxa de Frango c/Porção Dorsal Canção Congeladas kg",
-   "tipo": "frango congelado kg",
-   "preco": 7.48,
+   "produto": "Filezinho de Frango Empanado Canção 700g",
+   "tipo": "frango empanado 700g",
+   "preco": 13.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Filé de Peito de Frango Canção IQF 1kg",
+   "tipo": "filé de peito frango 1kg",
+   "preco": 16.48,
    "unidade": "kg",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-2-jpeg-6b0894114c8ee.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Coxinha da Asa de Frango Canção Congelada 1kg",
-   "tipo": "coxinha congelada kg",
+   "produto": "Coxa e Sobrecoxas a Passarinho Canção Congeladas 1kg",
+   "tipo": "coxas sobrecoxas passarinho frango 1kg",
+   "preco": 8.98,
+   "unidade": "kg",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Coxa e Sobrecoxas s/Osso Morgana IQF 1kg",
+   "tipo": "coxas sobrecoxas sem osso frango 1kg",
    "preco": 11.98,
    "unidade": "kg",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-2-jpeg-6b0894114c8ee.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Linguiça Aurora Churrasco Congelada 700g",
-   "tipo": "linguiça congelada 700g",
-   "preco": 12.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-2-jpeg-6b0894114c8ee.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Filé de Peito de Frango Canção Congelado Almofada kg",
-   "tipo": "filé de peito de frango congelado kg",
-   "preco": 15.98,
+   "produto": "Coxinhas das Asas de Frango Lar IQF 1kg",
+   "tipo": "coxinha de frango 1kg",
+   "preco": 10.98,
    "unidade": "kg",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-2-jpeg-6b0894114c8ee.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Empanado de Frango Steak Lar 100g",
-   "tipo": "empanado de frango 100g",
-   "preco": 1.18,
+   "produto": "Coxas de Frango Sadia Congeladas 1kg",
+   "tipo": "coxas de frango congeladas 1kg",
+   "preco": 9.98,
+   "unidade": "kg",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Linguiça de Frango ou Suína Seara Congelada 600g",
+   "tipo": "linguica congelada 600g",
+   "preco": 10.98,
+   "unidade": "kg",
+   "obs": "Levando mais sai R$ 9,98",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Steak Empanado de Frango Nobre 100g",
+   "tipo": "steak empanado frango 100g",
+   "preco": 0.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-2-jpeg-6b0894114c8ee.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Hot Bowls ou Macn Cheese Sadia 300g",
-   "tipo": "macarrão instantâneo 300g",
+   "produto": "Tekitos Seara 275g/300g",
+   "tipo": "tekito 275g/300g",
    "preco": 7.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-2-jpeg-6b0894114c8ee.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Salame Inteiro Perdigão Ouro kg",
-   "tipo": "salame 1kg",
-   "preco": 49.9,
-   "unidade": "kg",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-2-jpeg-6b0894114c8ee.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Batata Congelada Carinhas Bem Brasil 1,05kg",
-   "tipo": "batata congelada 1kg",
-   "preco": 14.98,
+   "produto": "Salsicha Perdigão Hot Dog/Defumada/Frango 500g",
+   "tipo": "salsicha hot dog defumada frango 500g",
+   "preco": 8.98,
    "unidade": "un",
-   "obs": "Levando mais sai R$ 12,98",
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-3-jpeg-6b0894171cc2c.jpeg"
+   "obs": "Levando mais sai R$ 7,98",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Requeijão Veneza 400g",
-   "tipo": "requeijao 400g",
-   "preco": 11.78,
+   "produto": "Lasanha Perdigão 1kg",
+   "tipo": "lasanha 1kg",
+   "preco": 13.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-3-jpeg-6b0894171cc2c.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Margarina Claybom 500g (Exceto Sabor Manteiga)",
+   "produto": "Penne ou Fettuccine Meu Menu Perdigão 300g",
+   "tipo": "massa 300g",
+   "preco": 6.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-03-jpeg-6b13236ab89b5.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Pizza Perdigão 460g",
+   "tipo": "pizza 460g",
+   "preco": 12.48,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-04-jpeg-6b132369e56e7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Hambúrguer Sadia Misto 56g",
+   "tipo": "hamburguer 56g",
+   "preco": 0.88,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-04-jpeg-6b132369e56e7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Batata McCain Airfryer Extra 1,2kg ou Crinkle 1,5kg",
+   "tipo": "batata frita 1.2kg ou 1.5kg",
+   "preco": 24.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-04-jpeg-6b132369e56e7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Bisnaguinha Visconti 240g",
+   "tipo": "bisnaguinha 240g",
+   "preco": 4.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-04-jpeg-6b132369e56e7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Nata Della Vita 300g",
+   "tipo": "nata 300g",
+   "preco": 6.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-04-jpeg-6b132369e56e7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Margarina Doriana 500g",
    "tipo": "margarina 500g",
+   "preco": 7.48,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-04-jpeg-6b132369e56e7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Suco de Laranja Integral Suq 1,5l",
+   "tipo": "suco 1,5l",
+   "preco": 16.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-04-jpeg-6b132369e56e7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Leite Fermentado Holandês 1250g",
+   "tipo": "leite fermentado 1250g",
+   "preco": 9.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-04-jpeg-6b132369e56e7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Bebida Láctea Tirol 1l",
+   "tipo": "bebida lactea 1l",
    "preco": 5.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-3-jpeg-6b0894171cc2c.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-04-jpeg-6b132369e56e7.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Pão de Alho Massa Da Boa 300g",
-   "tipo": "pao de alho 300g",
-   "preco": 6.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-3-jpeg-6b0894171cc2c.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Bisnaguinha Vital 300g ou Pão de Forma Vital Tradicional 400g",
-   "tipo": "pao tradicional 300g/400g",
-   "preco": 4.98,
-   "unidade": "cada",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-3-jpeg-6b0894171cc2c.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Bebida Láctea Choco Leite 880ml",
-   "tipo": "bebida lactea chocolate 880ml",
-   "preco": 7.78,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-3-jpeg-6b0894171cc2c.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Bebida Láctea Pirakids 200ml",
-   "tipo": "bebida lactea chocolate 200ml",
-   "preco": 0.99,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-3-jpeg-6b0894171cc2c.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Iogurte Tirol Pedaços 400g",
-   "tipo": "iogurte 400g",
-   "preco": 6.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-3-jpeg-6b0894171cc2c.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Petit Suisse Turma do Shrek 320g",
-   "tipo": "petit suisse 320g",
-   "preco": 4.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-3-jpeg-6b0894171cc2c.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Sobremesa Danone Danette 540g",
-   "tipo": "sobremesa 540g",
-   "preco": 14.48,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-3-jpeg-6b0894171cc2c.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Tirol Kids Bebida Láctea 200ml",
-   "tipo": "bebida lactea 200ml",
-   "preco": 1.38,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-3-jpeg-6b0894171cc2c.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Tirol Leite Zero Lactose 1L",
+   "produto": "Leite Zero Lactose Tirol 1L",
    "tipo": "leite 1l",
    "preco": 4.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-3-jpeg-6b0894171cc2c.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-04-jpeg-6b132369e56e7.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Chocolate Lacta Barra 80g/90g/104g",
-   "tipo": "chocolate barra 80g-104g",
-   "preco": 6.98,
+   "produto": "Cereal Sucrilhos Original 700g",
+   "tipo": "cereal 700g",
+   "preco": 17.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Chocolate Stick Nestlé 26g ou Garoto 24g",
-   "tipo": "chocolate stick 24g-26g",
-   "preco": 2.38,
+   "produto": "Achocolatado em Pó Apti 700g",
+   "tipo": "achocolatado 700g",
+   "preco": 11.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Doce de Leite Tirol 350g",
+   "produto": "Bis Lacta 302,4g",
+   "tipo": "biscoito 302g",
+   "preco": 18.48,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Pêssegos em Calda Abeto 485g",
+   "tipo": "pêssego em calda 485g",
+   "preco": 9.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Leite Condensado Semidesnatado Italac 395g",
+   "tipo": "leite condensado 395g",
+   "preco": 4.78,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Doce de Leite Néctar 350g",
    "tipo": "doce de leite 350g",
+   "preco": 7.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Massa p/Tapioca Rocha 1kg",
+   "tipo": "tapioca 1kg",
+   "preco": 9.98,
+   "unidade": "kg",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Leite de Coco Do Vale 200ml ou Coco Ralado Nordeste 100g",
+   "tipo": "leite de coco 200ml ou coco ralado 100g",
+   "preco": 3.88,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Café Melitta Regiões Brasileiras 250g",
+   "tipo": "cafe 250g",
+   "preco": 17.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Biscoito Recheado Ninfa 110g",
+   "tipo": "biscoito recheado 110g",
+   "preco": 1.38,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Granola Jasmine Integral 1kg",
+   "tipo": "granola 1kg",
+   "preco": 28.98,
+   "unidade": "kg",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Snack Club Social 115g",
+   "tipo": "snack 115g",
    "preco": 7.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Creme de Avelã c/Cacau Barion 280g",
-   "tipo": "creme de avela 280g",
-   "preco": 19.48,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Achocolatado Toddy Original 1,02kg",
-   "tipo": "achocolatado 1,02kg",
-   "preco": 19.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Casquinha de Sorvete Barion 75g",
-   "tipo": "sorvete casquinha 75g",
-   "preco": 6.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Geleia Queensberry Gourmet 310g/320g",
-   "tipo": "geleia 310g-320g",
-   "preco": 20.98,
-   "unidade": "cada",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Café Nescafé Original 200g",
-   "tipo": "cafe solúvel 200g",
-   "preco": 23.98,
-   "unidade": "cada",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Café Iguacu Solúvel Tradicional 200g",
-   "tipo": "cafe solúvel 200g",
-   "preco": 24.98,
-   "unidade": "cada",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Granola Mãe Terra Castanhas 250g",
-   "tipo": "granola 250g",
-   "preco": 10.98,
-   "unidade": "cada",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Milho Verde Bonare 170g",
-   "tipo": "milho verde em lata 170g",
-   "preco": 2.58,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Maionese Hellmann's 657g",
-   "tipo": "maionese 657g",
-   "preco": 12.88,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Batata Palha Kifritas 70g",
-   "tipo": "batata palha 70g",
-   "preco": 3.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Granola Alquimya Premium 500g",
-   "tipo": "granola 500g",
-   "preco": 29.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Molho de Tomate Bonare Sachê 300g",
-   "tipo": "molho de tomate 300g",
-   "preco": 1.48,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Ovos de Codorna Lembeck 300g",
-   "tipo": "ovos em conserva 300g",
-   "preco": 12.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Tempero Maggi Meu Segredo 49g",
-   "tipo": "tempero 49g",
-   "preco": 2.98,
-   "unidade": "cada",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Óleo de Girassol Sinha 900ml",
-   "tipo": "oleo de girassol 900ml",
+   "produto": "Batata Ondulada Pringles 100g/104g/109g",
+   "tipo": "batata frita 100g",
    "preco": 9.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-4-jpeg-6b0894164565a.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Vinho Chileno Micaela Varietal 750ml",
-   "tipo": "vinho 750ml",
-   "preco": 26.9,
+   "produto": "Ketchup Heinz 1,033kg",
+   "tipo": "ketchup 1l",
+   "preco": 17.9,
+   "unidade": "kg",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Feijão Preto Caldão 1kg",
+   "tipo": "feijao 1kg",
+   "preco": 7.48,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Espumante Garibaldi Vero 750ml",
+   "produto": "Pepino Life 300g",
+   "tipo": "pepino em conserva 300g",
+   "preco": 6.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Molho de Tomate Pomodoro Sachê 300g",
+   "tipo": "molho de tomate sachê 300g",
+   "preco": 0.99,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Maionese Hellmann's Tradicional Bisnaga 750g ou Sachê 800g",
+   "tipo": "maionese tradicional 750g/800g",
+   "preco": 11.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-05-jpeg-6b132370418fe.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Espumante Salton Classic 750ml",
    "tipo": "espumante 750ml",
-   "preco": 27.9,
+   "preco": 21.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Vodka Smirnoff 1,75l",
-   "tipo": "vodka 1,75l",
-   "preco": 52.9,
+   "produto": "Whisky White Horse 1l",
+   "tipo": "whisky 1l",
+   "preco": 65.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Aguardente 51 Pirassununga 965ml",
-   "tipo": "aguardente 965ml",
-   "preco": 12.9,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Chopp Athena 1,5l",
-   "tipo": "chopp garrafa 1.5l",
-   "preco": 10.88,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Whiskey Jack Daniel's 1l",
-   "tipo": "whiskey 1l",
-   "preco": 146.9,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
@@ -1218,98 +1468,118 @@
    "preco": 88.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Conhaque Dreher 900ml",
-   "tipo": "conhaque 900ml",
-   "preco": 20.98,
+   "produto": "Cerveja Eisenbahn Ipa 355ml",
+   "tipo": "cerveja 355ml",
+   "preco": 5.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Cerveja Dubai 350ml",
+   "produto": "Licor de Limão Moicana 965ml",
+   "tipo": "licor 965ml",
+   "preco": 11.48,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Rum Bacardi Carta Blanca 980ml",
+   "tipo": "rum 980ml",
+   "preco": 51.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Cerveja Heineken Ultimate s/Glúten 350ml",
    "tipo": "cerveja lata 350ml",
-   "preco": 2.58,
+   "preco": 5.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Cerveja Estrella Galicia Lager 350ml",
+   "produto": "Cerveja Estrella Galicia 350ml",
    "tipo": "cerveja lata 350ml",
    "preco": 3.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Cerveja Therezópolis Gold 350ml",
+   "produto": "Cerveja Antarctica 350ml",
    "tipo": "cerveja lata 350ml",
-   "preco": 3.78,
+   "preco": 3.55,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Refrigerante Sukita Laranja 2l",
-   "tipo": "refrigerante 2l",
-   "preco": 6.98,
+   "produto": "Chopp Athena 1,5l",
+   "tipo": "chopp garrafa 1.5l",
+   "preco": 10.88,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Cerveja Brahma Chopp c/18un 350ml",
+   "produto": "Cerveja Dubai Puro Malte 350ml",
    "tipo": "cerveja lata 350ml",
-   "preco": 59.0,
+   "preco": 2.58,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Cerveja Skol Pilsen 350ml",
+   "produto": "Cerveja Corona Zero 350ml",
    "tipo": "cerveja lata 350ml",
-   "preco": 3.45,
+   "preco": 5.75,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Néctar FrutoBenne 1l",
-   "tipo": "nectar 1l",
-   "preco": 5.58,
-   "unidade": "un",
+   "produto": "Água Tônica Antarctica 350ml",
+   "tipo": "agua tonica lata 350ml",
+   "preco": 3.58,
+   "unidade": "cada",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Suco Campo Largo 1,35l",
-   "tipo": "suco 1,35l",
-   "preco": 13.9,
+   "produto": "Refrigerante Sprite Lemon Fresh 1,5l",
+   "tipo": "refrigerante garrafa 1.5l",
+   "preco": 5.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
@@ -1318,338 +1588,338 @@
    "preco": 9.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-5-jpeg-6b089414263d0.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Kit Seda Shampoo 300ml + Condicionador 190ml",
+   "produto": "Refresco em Pó Frisco 18g",
+   "tipo": "refresco em po 18g",
+   "preco": 0.48,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Refrigerante Guaraná Kuat 2l",
+   "tipo": "refrigerante guarana 2l",
+   "preco": 6.38,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-06-jpeg-6b13236c37921.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Kit Siage Shampoo 250ml + Condicionador 125ml",
    "tipo": "kit shampoo e condicionador",
-   "preco": 16.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Creme p/Pentear Seda Boom 1kg",
-   "tipo": "creme para pentear",
-   "preco": 26.98,
-   "unidade": "kg",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Óleo Capilar Beauty 40ml",
-   "tipo": "óleo capilar",
-   "preco": 16.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Shampoo Bozzano 325ml",
-   "tipo": "shampoo",
-   "preco": 19.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Gillette Venus Suave Aparato Depilatório c/4un",
-   "tipo": "aparelho depilatorio",
-   "preco": 22.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Dove Desodorante Roll-on 50ml",
-   "tipo": "desodorante roll-on",
-   "preco": 9.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Bozzano Gel Fixador 300g",
-   "tipo": "gel fixador",
-   "preco": 17.48,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Sabonete Líquido Protex Baby 400ml",
-   "tipo": "sabonete liquido baby 400ml",
-   "preco": 21.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Sabonete Líquido Dihellen 1l (Exceto Antibac)",
-   "tipo": "sabonete liquido frutal 1l",
-   "preco": 15.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Hidratante Nivea Body Milk 400ml (Exceto Q10)",
-   "tipo": "hidratante corporal 400ml",
-   "preco": 19.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Talco Infantil Anjinho 100g",
-   "tipo": "talco infantil 100g",
-   "preco": 11.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Kit Escova Dental Condor Leve 3un Pague 2un",
-   "tipo": "kit escova dental",
-   "preco": 16.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Kit Escova Dental Oral-B Kids c/4un",
-   "tipo": "kit escova dental",
-   "preco": 17.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Roupa Íntima Mili Pants Vita Care P/M/G/XG c/16un",
-   "tipo": "roupa íntima 16un",
-   "preco": 49.9,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Creme Dental Oral-B 3D White Branqueamento 70g",
-   "tipo": "creme dental 70g",
-   "preco": 8.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Gel Dental Tandy 50g",
-   "tipo": "gel dental 50g",
-   "preco": 6.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Creme Dental Colgate Máxima Proteção 180g",
-   "tipo": "creme dental 180g",
-   "preco": 8.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-6-jpeg-6b08941574fdb.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Lava-roupas em Pó Brilhante 2,4kg",
-   "tipo": "lava-roupas em pó 2,4kg",
-   "preco": 18.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-7-jpeg-6b0894133d099.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Lava-roupas em Pó Girando Sol 4kg",
-   "tipo": "lava-roupas em pó 4kg",
-   "preco": 23.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-7-jpeg-6b0894133d099.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Lava-roupas em Pó Surf 2,4kg",
-   "tipo": "lava-roupas em pó 2,4kg",
-   "preco": 16.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-7-jpeg-6b0894133d099.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Lava-roupas Líquido Omo 3l",
-   "tipo": "lava-roupas liquido 3l",
-   "preco": 29.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-7-jpeg-6b0894133d099.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Lava-roupas Líquido Girando Sol 3l",
-   "tipo": "lava-roupas liquido 3l",
-   "preco": 21.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-7-jpeg-6b0894133d099.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Amaciante Concentrado Girando Sol 1,5l",
-   "tipo": "amaciante concentrado 1,5l",
-   "preco": 20.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-7-jpeg-6b0894133d099.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Amaciante Girando Sol 5l",
-   "tipo": "amaciante 5l",
-   "preco": 16.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-7-jpeg-6b0894133d099.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Limpador Veja Perfumado Concentrado 100ml",
-   "tipo": "limpador 100ml",
-   "preco": 10.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-7-jpeg-6b0894133d099.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Pano Multiuso Alklin Rolo c/25un",
-   "tipo": "pano multiuso 25un",
-   "preco": 10.98,
-   "unidade": "cada",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-7-jpeg-6b0894133d099.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Jogo de Copos Nadir Light c/6un",
-   "tipo": "jogo de copos",
-   "preco": 26.9,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Tigela Marinex Facilita Vap 1l",
-   "tipo": "tigela",
-   "preco": 19.9,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Panela de Pressão Fuzipar Polida 4,5l",
-   "tipo": "panela de pressão",
    "preco": 69.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Pipoqueira Elétrica Agratto Vermelha",
-   "tipo": "pipoqueira elétrica",
-   "preco": 99.9,
+   "produto": "Kit Dove Shampoo 350ml + Condicionador 150ml",
+   "tipo": "kit shampoo e condicionador",
+   "preco": 24.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Ducha Zagone Moment Preta 7500W",
-   "tipo": "ducha 7500w",
-   "preco": 128.9,
+   "produto": "Óleo Capilar Beauty Color 100ml",
+   "tipo": "oleo capilar",
+   "preco": 19.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Carvão Ki-Carvão Acácia Negra 8kg",
-   "tipo": "carvao 8kg",
-   "preco": 43.9,
-   "unidade": "kg",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "produto": "Shampoo Head & Shoulders 400ml",
+   "tipo": "shampoo 400ml",
+   "preco": 24.9,
+   "unidade": "un",
+   "obs": "Levando mais sai R$ 22,90",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Churrasqueira JN Média",
-   "tipo": "churrasqueira media",
-   "preco": 204.9,
+   "produto": "Kit Aparelho Gillette Mach3 + 3 Cargas",
+   "tipo": "kit barbear 3 lâminas + 3 recargas",
+   "preco": 35.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Aparelho Descartável p/Barbear Gillette Prestobarba3 c/4un",
+   "tipo": "aparelho descartavel 4 unidades",
+   "preco": 20.98,
+   "unidade": "un",
+   "obs": "Levando mais sai R$ 18,98",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Sabonete Líquido Dihellen Refil 400ml (Exceto Antibac)",
+   "tipo": "sabonete liquido 400ml",
+   "preco": 8.48,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Desodorante Aero Rexona Clinical 150ml",
+   "tipo": "desodorante aerossol 150ml",
+   "preco": 17.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Fio Dental Condor Tradicional 100m",
+   "tipo": "fio dental 100m",
+   "preco": 8.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Enxaguante Colgate Plax 500ml",
+   "tipo": "enxaguante bucal 500ml",
+   "preco": 12.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Absorvente Always Super Proteção c/32un",
+   "tipo": "absorvente 32 un",
+   "preco": 13.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Protetor Diário Carefree c/80un",
+   "tipo": "protetor diario 80 un",
+   "preco": 22.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Escova Dental Condor Antibac Leve 2un Pague 1un",
+   "tipo": "escova dental 2 un",
+   "preco": 11.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Roupa Íntima Plenitude Plus c/32un",
+   "tipo": "roupa íntima 32 un",
+   "preco": 99.98,
+   "unidade": "un",
+   "obs": "Levando mais sai R$ 89,98",
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Toalhas Umedecidas Huggies Disney Tripla Proteção c/88un",
+   "tipo": "toalha umedecida 88 un",
+   "preco": 8.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Sabonete Líquido Huggies Extra Suave Refil 400ml",
+   "tipo": "sabonete líquido 400ml",
+   "preco": 18.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-07-jpeg-6b132367c566d.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Brilhante Lava-roupas em Pó Brilhante s/Perfume 4kg",
+   "tipo": "lava-roupas em pó 4kg",
+   "preco": 28.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "OMO Lava-roupas em Pó Omo Todo Ciclo 2,2kg",
+   "tipo": "lava-roupas em pó 2.2kg",
+   "preco": 24.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Exigente Lava-roupas Exigente 5l",
+   "tipo": "lava-roupas líquido 5l",
+   "preco": 27.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Girando Sol Lava-roupas Líquido Girando Sol 3l",
+   "tipo": "lava-roupas líquido 3l",
+   "preco": 23.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Sapólio Saponáceo Sapólio Cremoso 450ml",
+   "tipo": "saponáceo cremoso 450ml",
+   "preco": 11.78,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Finish Lava-louças em Pó Finish Advanced 1kg",
+   "tipo": "lava-louças em pó 1kg",
+   "preco": 38.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Limpador Perfumado Concentrado Glade 120ml",
+   "tipo": "limpador 120ml",
+   "preco": 13.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Desinfetante Pinho Sol 1,75l",
+   "tipo": "desinfetante 1,75l",
+   "preco": 14.98,
+   "unidade": "cada",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Amaciante Concentrado Girando Sol 1L",
+   "tipo": "amaciante 1l",
+   "preco": 14.98,
+   "unidade": "cada",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Limpador Veja Perfumado 2l",
+   "tipo": "limpador multiuso 2l",
+   "preco": 13.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Limpador Veja Banheiro/Tira Limo/Desengordurante 500ml",
+   "tipo": "limpador banheiro 500ml",
+   "preco": 16.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Pano Reutilizável em Rolo Scott Duramax c/16un",
+   "tipo": "pano reutilizavel rolo",
+   "preco": 21.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Papel Higiênico Mili Max 60m c/12un",
+   "tipo": "papel higienico",
+   "preco": 23.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Vassoura Novica Original",
+   "tipo": "vassoura",
+   "preco": 14.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-08-jpeg-6b1323692fad7.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Chaleira Elétrica Koti Preta 1,5l",
+   "tipo": "chaleira eletrica 1.5l",
+   "preco": 59.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
   },
   {
    "mercado": "combo",
@@ -1658,308 +1928,338 @@
    "preco": 69.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Guarda-sol Mor Poliéster Alumínio Articulado Estampas Diversas 2,40m",
-   "tipo": "guarda-sol 2,40m",
-   "preco": 174.0,
+   "produto": "Kit Assador Faca e Chaira Mor",
+   "tipo": "kit assador faca chaira",
+   "preco": 27.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Carrinho de Praia Mor Ref.:2495",
-   "tipo": "carrinho de praia",
-   "preco": 194.0,
+   "produto": "Grelha Aço ADM Ref.:GR-I-304M",
+   "tipo": "grelha aco",
+   "preco": 182.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Ventilador de Coluna Ventisol c/6 Pás 50cm",
-   "tipo": "ventilador coluna 50cm",
-   "preco": 209.9,
+   "produto": "Lixeira Plasvale Recicle 35l Ref:375LP",
+   "tipo": "lixeira 35l",
+   "preco": 29.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Gran Box Plasutil 29l Ref:2759",
+   "tipo": "caixa organizadora 29l",
+   "preco": 39.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Caixa Térmica Mor Cores Diversas 34l",
+   "tipo": "caixa termica 34l",
+   "preco": 99.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Carvão Ki-Carvão Acácia Negra 5kg",
+   "tipo": "carvao 5kg",
+   "preco": 28.98,
+   "unidade": "kg",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Ventilador de Coluna Ventisol c/6 Pás 40cm",
+   "tipo": "ventilador coluna 40cm",
+   "preco": 189.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
   },
   {
    "mercado": "combo",
    "produto": "Ventilador Ventisol Turbo c/6 Pás 40cm",
-   "tipo": "ventilador mesa 40cm",
+   "tipo": "ventilador turbo 40cm",
    "preco": 139.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Pilha Duracell Optimum AA ou AAA c/4un",
-   "tipo": "pilha aa ou aaa 4un",
-   "preco": 28.9,
-   "unidade": "cada",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Tapetes Higiênicos Turma do Pinicão c/7un",
-   "tipo": "tapete higienico pet 7un",
-   "preco": 15.48,
-   "unidade": "cada",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Areia Higiênica Pipicat Classic 12kg",
-   "tipo": "areia higienica pet 12kg",
-   "preco": 35.9,
+   "produto": "Pilhas Duracell AA ou AAA c/4un",
+   "tipo": "pilhas aa ou aaa 4un",
+   "preco": 23.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Ração Champ 85g ou Kitekat 70g",
-   "tipo": "racao pet sachet",
-   "preco": 2.18,
+   "produto": "Guarda-sol Mor Poliéster 2m",
+   "tipo": "guarda-sol 2m",
+   "preco": 149.0,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Ração p/Cães Champ 900g",
-   "tipo": "racao cachorro adulto",
-   "preco": 9.48,
+   "produto": "Areia Higiênica Pipicat Floral 4kg",
+   "tipo": "areia higiênica gato 4kg",
+   "preco": 18.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Ração p/Gatos Kitekat 900g",
-   "tipo": "racao gato sachet",
-   "preco": 9.48,
+   "produto": "Tapetes Higiênicos Turma do PiniCão c/30un",
+   "tipo": "tapete higiênico cachorro 30un",
+   "preco": 57.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Ração p/Cães Pedigree Leve 10,1kg Pague 9kg",
-   "tipo": "racao cachorro leve",
-   "preco": 88.9,
+   "produto": "Piscina Mor Infantil 1000l",
+   "tipo": "piscina infantil 1000l",
+   "preco": 184.0,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-8-jpeg-6b0894124d4db.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Linguiça Suína Sadia Congelada 5kg",
-   "tipo": "linguica congelada 5kg",
+   "produto": "Ração KiteKat p/Gatos 2,7kg",
+   "tipo": "racao gato 2.7kg",
+   "preco": 27.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Ração p/Cães Pedigree Essencial 900g",
+   "tipo": "racao cao 900g",
+   "preco": 12.48,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Ração Pedigree p/Cães 7kg",
+   "tipo": "racao cao 7kg",
    "preco": 79.9,
+   "unidade": "cada",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Biscoito p/Cão Biscrok Pedigree 500g",
+   "tipo": "biscoito cao 500g",
+   "preco": 19.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-09-jpeg-6b13236dc3a77.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Linguiça Suína Sadia Toscana Congelada 5kg",
+   "tipo": "linguica congelada 5kg",
+   "preco": 74.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
   },
   {
    "mercado": "combo",
    "produto": "Salsicha Hot Dog Seara 3kg",
-   "tipo": "salsicha hot dog 3kg",
-   "preco": 24.9,
-   "unidade": "kg",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Bacon Seara Pedaço kg",
-   "tipo": "bacon pedaço kg",
-   "preco": 35.9,
-   "unidade": "kg",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Mini Chicken Perdigão 1kg",
-   "tipo": "mini chicken 1kg",
-   "preco": 17.98,
-   "unidade": "kg",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Coxinhas de Frango Tigrão Congeladas 1kg",
-   "tipo": "coxinha congelada 1kg",
-   "preco": 19.98,
+   "tipo": "salsicha 3kg",
+   "preco": 24.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Massa de Pastel Da Boa 2kg",
-   "tipo": "massa de pastel 2kg",
-   "preco": 21.78,
+   "produto": "Empanitos Lar 1,5kg",
+   "tipo": "empanados 1,5kg",
+   "preco": 18.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Óleo de Algodão Soya 15,8l",
-   "tipo": "oleo de algodao 15,8l",
-   "preco": 195.0,
+   "produto": "Batata EasyChef Tradicional 2kg",
+   "tipo": "batata congelada 2kg",
+   "preco": 16.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Margarina Sofiteli 75% Lipídios 15kg",
-   "tipo": "margarina 15kg",
-   "preco": 131.98,
+   "produto": "Massa p/Pastel em Rolo La Nonna 2kg",
+   "tipo": "massa para pastel 2kg",
+   "preco": 18.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Margarina Qualy 1kg",
+   "tipo": "margarina 1kg",
+   "preco": 16.78,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Maionese Salada 3kg",
+   "tipo": "maionese 3kg",
+   "preco": 27.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Ovos Codorna Daoli Balde 900g",
+   "tipo": "ovos codorna 900g",
+   "preco": 29.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Pão de Queijo Essência Mineira 1kg",
+   "tipo": "pao de queijo 1kg",
+   "preco": 8.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Gordura Composta de Soja e Palma Fry 400 Coamo 14,5kg",
+   "tipo": "gordura vegetal 14,5kg",
+   "preco": 165.0,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Creme de Avelã Ritter 550g",
+   "tipo": "creme de avelã 550g",
+   "preco": 34.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
+  },
+  {
+   "mercado": "combo",
+   "produto": "Pepino Estrela do Vale 1,8kg",
+   "tipo": "pepino em conserva 1,8kg",
+   "preco": 29.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
   },
   {
    "mercado": "combo",
    "produto": "Milho Verde Oderich 2kg",
-   "tipo": "milho verde lata 2kg",
+   "tipo": "milho verde em conserva 2kg",
    "preco": 26.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Extrato Tomate Elefante 850g",
-   "tipo": "extrato de tomate lata 850g",
-   "preco": 13.98,
+   "produto": "Água Mineral Armazém 5l",
+   "tipo": "agua mineral 5l",
+   "preco": 5.98,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Molho de Tomate Fugini Tradicional 1,020kg",
-   "tipo": "molho de tomate sachê 1020g",
-   "preco": 7.98,
+   "produto": "Filtro de Papel Brigitta c/30un",
+   "tipo": "filtro de papel 30un",
+   "preco": 3.38,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
   },
   {
    "mercado": "combo",
-   "produto": "Amido de Milho APTI 1kg",
-   "tipo": "amido de milho 1kg",
-   "preco": 9.98,
+   "produto": "Assadeira Marinex Retangular Funda 5l Ref:6538",
+   "tipo": "assadeira 5l",
+   "preco": 35.9,
    "unidade": "un",
    "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Bombom Neugebauer Amor Carioca 500g",
-   "tipo": "bombom 500g",
-   "preco": 24.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Amendoim Torrado Guimarães 1,008kg",
-   "tipo": "amendoim torrado 1kg",
-   "preco": 19.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Suco de Laranja Naturatty 2,8l",
-   "tipo": "suco de laranja 2,8l",
-   "preco": 19.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Açúcar União Premium Sachê 5g/400un",
-   "tipo": "acucar sachete 5g",
-   "preco": 18.78,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Toalha Papel Maxim Stylus c/100un",
-   "tipo": "toalha papel 100un",
-   "preco": 3.58,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Assadeira Marinex Retangular c/Tampa Funda 5,3l",
-   "tipo": "assadeira retangular 5,3l",
-   "preco": 44.9,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Sabonete Siene 85g",
-   "tipo": "sabonete 85g",
-   "preco": 1.58,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-04",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-combo-27-11-9-jpeg-6b089410581ce.jpeg"
+   "valido_ate": "2026-12-05",
+   "fonte": "https://www.comboatacadista.com.br/upload/offer_image/encarte-sabadao-combo-05-12-2026-10-jpeg-6b13236f6c209.jpeg"
   },
   {
    "mercado": "combo",
