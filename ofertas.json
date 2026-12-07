@@ -1,6 +1,156 @@
 {
- "atualizado": "2026-12-07T08:41:58-03:00",
+ "atualizado": "2026-12-07T11:01:46-03:00",
  "ofertas": [
+  {
+   "mercado": "fatima",
+   "produto": "Sabão Líquido OMO Lavagem Perfeita Sachê 900ml",
+   "tipo": "sabao liquido sachete 900ml",
+   "preco": 12.88,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 13,88 un",
+   "valido_ate": "2026-12-07",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/tJHQi7vMSpiS1xyJK6jhQB7zMwTUbPywy4hctm5P.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Água Sanitária Zavaski 2L",
+   "tipo": "agua sanitaria 2l",
+   "preco": 4.98,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 5,98 un",
+   "valido_ate": "2026-12-07",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/tJHQi7vMSpiS1xyJK6jhQB7zMwTUbPywy4hctm5P.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Lava Louças Zavaski 500ml",
+   "tipo": "lava loucas 500ml",
+   "preco": 1.68,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 1,98 un",
+   "valido_ate": "2026-12-07",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/tJHQi7vMSpiS1xyJK6jhQB7zMwTUbPywy4hctm5P.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Papel Higiênico Qualité Campione com 4 rolos",
+   "tipo": "papel higienico 4 rolos",
+   "preco": 4.98,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 5,98 un",
+   "valido_ate": "2026-12-07",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/tJHQi7vMSpiS1xyJK6jhQB7zMwTUbPywy4hctm5P.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Shampoo Palmolive 350ml (exceto kids e anticaspa)",
+   "tipo": "shampoo 350ml",
+   "preco": 8.98,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 9,98 un",
+   "valido_ate": "2026-12-07",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/tJHQi7vMSpiS1xyJK6jhQB7zMwTUbPywy4hctm5P.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Sabão em pó OMO Lavagem Perfeita 2,4kg",
+   "tipo": "sabao em po 2.4kg",
+   "preco": 26.88,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 27,88 un",
+   "valido_ate": "2026-12-07",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/tJHQi7vMSpiS1xyJK6jhQB7zMwTUbPywy4hctm5P.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Carne Bovina Resf Acém",
+   "tipo": "carne bovina acém kg",
+   "preco": 34.87,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 35,87",
+   "valido_ate": "2026-12-07",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/0RdwRTLPDAc6XjVvpldGhR6PmjRcXjdzvXFeeXU5.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Areia Sanitária Putz Kelco 4kg",
+   "tipo": "areia sanitaria 4kg",
+   "preco": 10.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/xucDq1HQ6QsGiENBGhnGMvNQLtCybclsM5Zy5pua.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Ração Cães Birbo 1kg",
+   "tipo": "racao caes 1kg",
+   "preco": 16.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/xucDq1HQ6QsGiENBGhnGMvNQLtCybclsM5Zy5pua.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Cama Smart SS pets",
+   "tipo": "cama pet ss",
+   "preco": 59.9,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/xucDq1HQ6QsGiENBGhnGMvNQLtCybclsM5Zy5pua.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Snack Cães Maskotinho Sachê 50g",
+   "tipo": "snack caes 50g",
+   "preco": 10.0,
+   "unidade": "3 un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/xucDq1HQ6QsGiENBGhnGMvNQLtCybclsM5Zy5pua.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Ração Gatos Birbo 1kg",
+   "tipo": "racao gatos 1kg",
+   "preco": 21.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/xucDq1HQ6QsGiENBGhnGMvNQLtCybclsM5Zy5pua.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Tapete higiênico Great pets",
+   "tipo": "tapete higienico 60x60cm 07 un",
+   "preco": 14.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/xucDq1HQ6QsGiENBGhnGMvNQLtCybclsM5Zy5pua.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Sabonete Matadura Sarnicida 80g",
+   "tipo": "sabonete 80g",
+   "preco": 9.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/xucDq1HQ6QsGiENBGhnGMvNQLtCybclsM5Zy5pua.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Sabonete Matadura Uso Frequente 90g",
+   "tipo": "sabonete 90g",
+   "preco": 6.98,
+   "unidade": "un",
+   "obs": null,
+   "valido_ate": "2026-12-27",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/xucDq1HQ6QsGiENBGhnGMvNQLtCybclsM5Zy5pua.png"
+  },
   {
    "mercado": "fatima",
    "produto": "Cerveja Budweiser ZERO Lata 350ml",
