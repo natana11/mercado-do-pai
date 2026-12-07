@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T11:01:46-03:00",
+ "atualizado": "2026-12-07T16:03:07-03:00",
  "ofertas": [
   {
    "mercado": "fatima",
@@ -70,6 +70,196 @@
    "obs": "Sem Clube Fátima: R$ 35,87",
    "valido_ate": "2026-12-07",
    "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/0RdwRTLPDAc6XjVvpldGhR6PmjRcXjdzvXFeeXU5.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Carne Bovina Resf Coxão Fora kg",
+   "tipo": "carne bovina kg",
+   "preco": 38.9,
+   "unidade": "kg",
+   "obs": "Sem Clube Fátima: R$ 40,90 kg",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/FwDoq2Mqcz65esGjADPIJ5LyI3zs6jzDvi7pS127.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Sobrecoxa Morgana IQF 1kg",
+   "tipo": "carne de frango congelada kg",
+   "preco": 8.97,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 9,97 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/FwDoq2Mqcz65esGjADPIJ5LyI3zs6jzDvi7pS127.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Margarina Qualy 500g",
+   "tipo": "margarina 500g",
+   "preco": 7.97,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 8,97 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/FwDoq2Mqcz65esGjADPIJ5LyI3zs6jzDvi7pS127.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Ovos Codorna da Granja 300g",
+   "tipo": "ovos codorna 300g",
+   "preco": 12.88,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 13,88 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/FwDoq2Mqcz65esGjADPIJ5LyI3zs6jzDvi7pS127.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Mácarão Caseiro Dona Dida 500g",
+   "tipo": "macarrão 500g",
+   "preco": 5.98,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 6,98 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/FwDoq2Mqcz65esGjADPIJ5LyI3zs6jzDvi7pS127.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Arroz Parbolizado Copagro 1kg",
+   "tipo": "arroz 1kg",
+   "preco": 3.58,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 3,98 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/FwDoq2Mqcz65esGjADPIJ5LyI3zs6jzDvi7pS127.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Bebida Whey Piracanjuba 15g 250ml",
+   "tipo": "bebida whey 250ml",
+   "preco": 6.48,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 6,78 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/MVqTcb371XNPiGFOXbzUqPMGqBtwDeCbIqh2SFHd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Bombom caixa Nestlé 220g",
+   "tipo": "bombom caixa 220g",
+   "preco": 10.88,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 11,88 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/MVqTcb371XNPiGFOXbzUqPMGqBtwDeCbIqh2SFHd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Doce de Leite Tirol 350g",
+   "tipo": "doce de leite 350g",
+   "preco": 6.98,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 7,98 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/MVqTcb371XNPiGFOXbzUqPMGqBtwDeCbIqh2SFHd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Creme de Leite Nata Lactovale 300g",
+   "tipo": "creme de leite 300g",
+   "preco": 6.48,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 7,48 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/MVqTcb371XNPiGFOXbzUqPMGqBtwDeCbIqh2SFHd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Azeite Oliva Vidro Andorinha 500ml",
+   "tipo": "azeite oliva 500ml",
+   "preco": 28.9,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 29,90 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/MVqTcb371XNPiGFOXbzUqPMGqBtwDeCbIqh2SFHd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Refrigerante Sukita 2L",
+   "tipo": "refrigerante 2l",
+   "preco": 6.99,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 7,29 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/MVqTcb371XNPiGFOXbzUqPMGqBtwDeCbIqh2SFHd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Energético Baly lata 473ml",
+   "tipo": "energetico lata 473ml",
+   "preco": 5.49,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 5,99 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/MVqTcb371XNPiGFOXbzUqPMGqBtwDeCbIqh2SFHd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Sorvete Gelato Diêlo 490ml",
+   "tipo": "sorvete 490ml",
+   "preco": 28.9,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 30,90 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/MVqTcb371XNPiGFOXbzUqPMGqBtwDeCbIqh2SFHd.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Ventilador Coluna Ventisol Turbo 6p 50cm",
+   "tipo": "ventilador coluna",
+   "preco": 189.9,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 199,90 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/JbDHePxlTmxteuylRAAJrcxHzfPMUccsCk2RpV9Y.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Ração Cães Bandit 5kg",
+   "tipo": "racao para caes 5kg",
+   "preco": 30.9,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 31,90 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/JbDHePxlTmxteuylRAAJrcxHzfPMUccsCk2RpV9Y.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Guarda Sol Mor Faschion ref:003545",
+   "tipo": "guarda sol",
+   "preco": 35.9,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 39,90 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/JbDHePxlTmxteuylRAAJrcxHzfPMUccsCk2RpV9Y.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Lasanheira Retangular Funda nadir 5L",
+   "tipo": "lasanheira retangular 5l",
+   "preco": 39.9,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 44,90 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/JbDHePxlTmxteuylRAAJrcxHzfPMUccsCk2RpV9Y.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Sandalia Havaiana top",
+   "tipo": "sandalia havaiana",
+   "preco": 28.9,
+   "unidade": "un",
+   "obs": "Sem Clube Fátima: R$ 29,90 un",
+   "valido_ate": "2026-12-20",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/JbDHePxlTmxteuylRAAJrcxHzfPMUccsCk2RpV9Y.png"
   },
   {
    "mercado": "fatima",
@@ -150,6 +340,46 @@
    "obs": null,
    "valido_ate": "2026-12-27",
    "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/xucDq1HQ6QsGiENBGhnGMvNQLtCybclsM5Zy5pua.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Creme de Ricota Trad/ Light President 200g",
+   "tipo": "creme de ricota 200g",
+   "preco": 8.48,
+   "unidade": "un",
+   "obs": "sem clube fátima: R$8,98 un",
+   "valido_ate": "2026-12-13",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/YL5xRiESA0Q4GJ8uUpyrdyMtJYCQVyITu3eSWllK.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Petit Suisse Bob Esponja morango 320g",
+   "tipo": "petit suisse 320g",
+   "preco": 5.99,
+   "unidade": "un",
+   "obs": "sem clube fátima: R$6,49 un",
+   "valido_ate": "2026-12-13",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/YL5xRiESA0Q4GJ8uUpyrdyMtJYCQVyITu3eSWllK.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Pudim Leite Cond. Batavo 200g",
+   "tipo": "pudim 200g",
+   "preco": 6.99,
+   "unidade": "un",
+   "obs": "sem clube fátima: R$7,49 un",
+   "valido_ate": "2026-12-13",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/YL5xRiESA0Q4GJ8uUpyrdyMtJYCQVyITu3eSWllK.png"
+  },
+  {
+   "mercado": "fatima",
+   "produto": "Iogurte Batavo Surpresa 110g",
+   "tipo": "iogurte surpresa 110g",
+   "preco": 4.69,
+   "unidade": "un",
+   "obs": "sem clube fátima: R$4,99 un",
+   "valido_ate": "2026-12-13",
+   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/YL5xRiESA0Q4GJ8uUpyrdyMtJYCQVyITu3eSWllK.png"
   },
   {
    "mercado": "fatima",
