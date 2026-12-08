@@ -1,76 +1,6 @@
 {
- "atualizado": "2026-12-07T16:03:07-03:00",
+ "atualizado": "2026-12-08T07:00:10-03:00",
  "ofertas": [
-  {
-   "mercado": "fatima",
-   "produto": "Sabão Líquido OMO Lavagem Perfeita Sachê 900ml",
-   "tipo": "sabao liquido sachete 900ml",
-   "preco": 12.88,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 13,88 un",
-   "valido_ate": "2026-12-07",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/tJHQi7vMSpiS1xyJK6jhQB7zMwTUbPywy4hctm5P.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Água Sanitária Zavaski 2L",
-   "tipo": "agua sanitaria 2l",
-   "preco": 4.98,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 5,98 un",
-   "valido_ate": "2026-12-07",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/tJHQi7vMSpiS1xyJK6jhQB7zMwTUbPywy4hctm5P.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Lava Louças Zavaski 500ml",
-   "tipo": "lava loucas 500ml",
-   "preco": 1.68,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 1,98 un",
-   "valido_ate": "2026-12-07",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/tJHQi7vMSpiS1xyJK6jhQB7zMwTUbPywy4hctm5P.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Papel Higiênico Qualité Campione com 4 rolos",
-   "tipo": "papel higienico 4 rolos",
-   "preco": 4.98,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 5,98 un",
-   "valido_ate": "2026-12-07",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/tJHQi7vMSpiS1xyJK6jhQB7zMwTUbPywy4hctm5P.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Shampoo Palmolive 350ml (exceto kids e anticaspa)",
-   "tipo": "shampoo 350ml",
-   "preco": 8.98,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 9,98 un",
-   "valido_ate": "2026-12-07",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/tJHQi7vMSpiS1xyJK6jhQB7zMwTUbPywy4hctm5P.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Sabão em pó OMO Lavagem Perfeita 2,4kg",
-   "tipo": "sabao em po 2.4kg",
-   "preco": 26.88,
-   "unidade": "un",
-   "obs": "Sem Clube Fátima: R$ 27,88 un",
-   "valido_ate": "2026-12-07",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/tJHQi7vMSpiS1xyJK6jhQB7zMwTUbPywy4hctm5P.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Carne Bovina Resf Acém",
-   "tipo": "carne bovina acém kg",
-   "preco": 34.87,
-   "unidade": "kg",
-   "obs": "Sem Clube Fátima: R$ 35,87",
-   "valido_ate": "2026-12-07",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/0RdwRTLPDAc6XjVvpldGhR6PmjRcXjdzvXFeeXU5.png"
-  },
   {
    "mercado": "fatima",
    "produto": "Carne Bovina Resf Coxão Fora kg",
@@ -340,46 +270,6 @@
    "obs": null,
    "valido_ate": "2026-12-27",
    "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/xucDq1HQ6QsGiENBGhnGMvNQLtCybclsM5Zy5pua.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Creme de Ricota Trad/ Light President 200g",
-   "tipo": "creme de ricota 200g",
-   "preco": 8.48,
-   "unidade": "un",
-   "obs": "sem clube fátima: R$8,98 un",
-   "valido_ate": "2026-12-13",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/YL5xRiESA0Q4GJ8uUpyrdyMtJYCQVyITu3eSWllK.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Petit Suisse Bob Esponja morango 320g",
-   "tipo": "petit suisse 320g",
-   "preco": 5.99,
-   "unidade": "un",
-   "obs": "sem clube fátima: R$6,49 un",
-   "valido_ate": "2026-12-13",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/YL5xRiESA0Q4GJ8uUpyrdyMtJYCQVyITu3eSWllK.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Pudim Leite Cond. Batavo 200g",
-   "tipo": "pudim 200g",
-   "preco": 6.99,
-   "unidade": "un",
-   "obs": "sem clube fátima: R$7,49 un",
-   "valido_ate": "2026-12-13",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/YL5xRiESA0Q4GJ8uUpyrdyMtJYCQVyITu3eSWllK.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Iogurte Batavo Surpresa 110g",
-   "tipo": "iogurte surpresa 110g",
-   "preco": 4.69,
-   "unidade": "un",
-   "obs": "sem clube fátima: R$4,99 un",
-   "valido_ate": "2026-12-13",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/YL5xRiESA0Q4GJ8uUpyrdyMtJYCQVyITu3eSWllK.png"
   },
   {
    "mercado": "fatima",
