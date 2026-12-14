@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T16:00:20-03:00",
+ "atualizado": "2026-12-14T07:00:18-03:00",
  "ofertas": [
   {
    "mercado": "fatima",
@@ -273,56 +273,6 @@
   },
   {
    "mercado": "fatima",
-   "produto": "Cerveja Budweiser ZERO Lata 350ml",
-   "tipo": "cerveja lata 350ml",
-   "preco": 3.37,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/BaFdUlga5fFzWzOFnGEBQq1zFQgbClGWOaiLqFwm.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Bebida Beats Sense/GT Green mix/Red mix/Tropical Long 269ml",
-   "tipo": "bebida lata 269ml",
-   "preco": 5.59,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/BaFdUlga5fFzWzOFnGEBQq1zFQgbClGWOaiLqFwm.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Cerveja Corona Extra Long 330ml",
-   "tipo": "cerveja garrafa 330ml",
-   "preco": 5.99,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/BaFdUlga5fFzWzOFnGEBQq1zFQgbClGWOaiLqFwm.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Bebida Beats Sense/Red mix/Green mix/Tropical Lata 269ml",
-   "tipo": "bebida lata 269ml",
-   "preco": 5.47,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/BaFdUlga5fFzWzOFnGEBQq1zFQgbClGWOaiLqFwm.png"
-  },
-  {
-   "mercado": "fatima",
-   "produto": "Cerveja retornavel profissa Skol 300ml",
-   "tipo": "cerveja garrafa 300ml",
-   "preco": 2.33,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/BaFdUlga5fFzWzOFnGEBQq1zFQgbClGWOaiLqFwm.png"
-  },
-  {
-   "mercado": "fatima",
    "produto": "Refrigerante Guaraná Antarctica 2L",
    "tipo": "refrigerante 2l",
    "preco": 9.39,
@@ -410,96 +360,6 @@
    "obs": null,
    "valido_ate": "2026-12-16",
    "fonte": "https://fatimasupermercados.com.br/storage/media/2026/12/CvcrcTY9EOq2ZTqxW66JhD0ozgnYASLvsS50pkCE.png"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Castanha do Pará s/Casca Euro Company 100g",
-   "tipo": "castanha do pará sem casca 100g",
-   "preco": 18.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Mix de Frutas Secas Euro Company 150g",
-   "tipo": "mix de frutas secas 150g",
-   "preco": 15.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Milho Torrado e Salgado Euro Company 100g",
-   "tipo": "milho torrado 100g",
-   "preco": 8.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Castanha Caju Torrada s/Sal Euro Company 100g",
-   "tipo": "castanha de caju torrada 100g",
-   "preco": 17.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Castanha de Caju Feliz 100g",
-   "tipo": "castanha de caju 100g",
-   "preco": 15.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Ameixa Seca Feliz s/Caroço 100g",
-   "tipo": "ameixa seca sem caroço 100g",
-   "preco": 6.89,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Uva Passa Escura Feliz s/Semente 100g",
-   "tipo": "uva passa escura sem semente 100g",
-   "preco": 3.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Passa de Uva Preta s/Sementes Uniagro 500g",
-   "tipo": "uva passa preta sem semente 500g",
-   "preco": 15.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
-  },
-  {
-   "mercado": "combo",
-   "produto": "Ameixa Seca Preta s/Caroço Uniagro 500g",
-   "tipo": "ameixa seca preta sem caroço 500g",
-   "preco": 29.98,
-   "unidade": "un",
-   "obs": null,
-   "valido_ate": "2026-12-13",
-   "fonte": "https://www.comboatacadista.com.br/upload/offer_diverse_image/frutas-secas-30-11-jpeg-6b09daa4d8652.jpeg"
   },
   {
    "mercado": "combo",
